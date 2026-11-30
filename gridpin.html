@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GridPin Studio — AI 바이브코딩 UI 드래그 교정 · 4대 프레임워크 즉시 변환 도구</title>
-  <meta name="description" content="디에이치랩스(DH Labs) 공식 GridPin v1.0 허브. Cursor·Claude Code·v0 개발 시 채팅 대신 localhost 화면에서 12단 그리드+8pt 자석 스냅으로 드래그하고 번호 핀을 꽂아 0.01초 만에 React·SwiftUI·Flutter·CSS 패치로 변환합니다. 국내 ₩99,000 / 글로벌 $79·$12/mo.">
+  <meta name="description" content="디에이치랩스(DH Labs) 공식 GridPin v1.0 허브. Cursor·Claude Code·v0 개발 시 채팅 대신 localhost 화면에서 12단 그리드+8pt 자석 스냅으로 드래그하고 번호 핀을 꽂아 즉시 React·SwiftUI·Flutter·CSS 패치로 변환합니다. 국내 ₩39,000 / 글로벌 $79·$12/mo.">
   <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/gridpin.html">
   <link rel="alternate" hreflang="ko-KR" href="https://globaltrendhunterai.github.io/dhlabs/gridpin.html">
   <link rel="alternate" hreflang="en-US" href="https://globaltrendhunterai.github.io/dhlabs/blog/gridpin-en.html">
@@ -14,7 +14,7 @@
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="GridPin Studio — AI 코딩 UI 드래그 교정 · 4대 코드 변환 도구">
-  <meta property="og:description" content="채팅 프롬프트 5번 대신 마우스 드래그+도면 핀 한 번으로 CSS 셀렉터, 30줄 로컬 컨텍스트, .bak 백업 원자 패치까지 0.01초에 생성합니다.">
+  <meta property="og:description" content="채팅 프롬프트 5번 대신 마우스 드래그+도면 핀 한 번으로 CSS 셀렉터, 30줄 로컬 컨텍스트, .bak 백업 원자 패치까지 로컬에서 즉시 생성합니다.">
   <meta property="og:image" content="https://globaltrendhunterai.github.io/dhlabs/og-gridpin.png">
   <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/gridpin.html">
   <meta property="og:type" content="website">
@@ -45,10 +45,10 @@
       <h1>AI 채팅과 20px 여백 실랑이 대신 마우스로 끌고 핀만 꽂으세요</h1>
       <p style="margin-bottom:12px;">
         <strong>GridPin(그리드핀)은 무엇인가요?</strong> 디에이치랩스(DH Labs)가 제작한 AI 바이브코딩 전용 시각 레이아웃 교정 도구(Chrome MV3 + 로컬 브리지 <code>127.0.0.1:3741</code> + VS Code 확장)입니다.
-        Cursor, Claude Code, v0 개발 시 실행 중인 <code>localhost</code> 화면 위에 12단 가이드(<code>G</code>)와 8pt 자석 스냅을 띄워 마우스 드래그(<code>dx, dy, dw, dh</code>)와 번호 핀(<code>C</code>) 메모를 0.01초 만에 React/Tailwind · SwiftUI · Flutter · CSS 패치로 변환합니다. 국내 ₩99,000(스마트스토어 `#13888020698`), 크몽 `#872785`(₩49k/₩99k/₩149k), 글로벌 $79 영구 / $12 월간 패스로 즉시 공급됩니다.
+        Cursor, Claude Code, v0 개발 시 실행 중인 <code>localhost</code> 화면 위에 12단 가이드(<code>G</code>)와 8pt 자석 스냅을 띄워 마우스 드래그(<code>dx, dy, dw, dh</code>)와 번호 핀(<code>C</code>) 메모를 즉시 React/Tailwind · SwiftUI · Flutter · CSS 패치로 변환합니다. 국내 ₩39,000(스마트스토어 `#13888020698`), 크몽 `#872785`(₩39k/₩99k/₩149k), 글로벌 $79 영구 / $12 월간 패스로 즉시 공급됩니다.
       </p>
       <ul>
-        <li><strong>즉시 0.01초 로컬 변환</strong>: Tier 1 무료 내장 합성기로 React+Tailwind, SwiftUI, Flutter, CSS 패치 동시 생성</li>
+        <li><strong>무과금 즉시 로컬 변환</strong>: Tier 1 무료 내장 합성기로 React+Tailwind, SwiftUI, Flutter, CSS 패치 동시 생성</li>
         <li><strong>자동 <code>.bak</code> 백업 방어</strong>: 원본 파일 덮어쓰기 직전 <code>.gridpin_backups/</code> 스냅샷 보관 · 외부 경로 403 차단</li>
         <li><strong>최대 3대 기기 인증</strong>: <code>DH-</code> / <code>KMONG-</code> / Gumroad 고유 키 검증 및 30일 환불 보장</li>
       </ul>
@@ -63,15 +63,15 @@
           30줄 국소 컨텍스트로 원본 훼손 없이 정밀 수정합니다.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" data-track-cta="gridpin_smartstore_hero" href="https://smartstore.naver.com/dhlabs-official/products/13888020698" target="_blank" rel="noopener">스마트스토어 단품 구매 (₩99,000)</a>
+          <a class="btn-primary" data-track-cta="gridpin_smartstore_hero" href="https://smartstore.naver.com/dhlabs-official/products/13888020698" target="_blank" rel="noopener">스마트스토어 단품 구매 (₩39,000)</a>
           <a class="btn-secondary" data-track-cta="gridpin_gumroad_hero" href="https://dhlabs.gumroad.com/l/gridpin-pro" target="_blank" rel="noopener">Global Perpetual ($79)</a>
           <a class="link-secondary" data-track-cta="gridpin_gumroad_monthly_hero" href="https://dhlabs.gumroad.com/l/gridpin-monthly" target="_blank" rel="noopener">Monthly Pass ($12/mo)</a>
         </div>
         <p style="font-size:12.5px; color:var(--muted);">
-          업데이트: <time datetime="2026-11-21">2026-11-21</time> · 제작: 디에이치랩스(DH Labs, 610-16-92926) · 크몽 서비스 <code>#872785</code> 등록 완료
+          업데이트: <time datetime="2026-11-30">2026-11-30</time> · 제작: 디에이치랩스(DH Labs, 610-16-92926) · 크몽 서비스 <code>#872785</code> 라이브 판매중
         </p>
         <div class="proof-strip">
-          <div class="proof-pill"><strong>0.01초</strong><span>Tier 1 무과금 4대 언어 합성</span></div>
+          <div class="proof-pill"><strong>로컬 즉시</strong><span>Tier 1 무과금 4대 언어 합성</span></div>
           <div class="proof-pill"><strong>12단 + 8pt</strong><span>자석 스냅 · w-1/2 자동 판별</span></div>
           <div class="proof-pill"><strong>30줄</strong><span>원본 훼손 없는 핀포인트 컨텍스트</span></div>
         </div>
@@ -135,7 +135,7 @@
             <tr>
               <td><strong>추가 API 과금 여부</strong></td>
               <td>매 수정 턴마다 프롬프트·토큰 소모</td>
-              <td class="highlight-row">Tier 1 로컬 합성 0.01초 무과금 (Tier 2 BYOK 선택 가능)</td>
+              <td class="highlight-row">Tier 1 로컬 합성 즉시 생성 · 무과금 (Tier 2 BYOK 선택 가능)</td>
             </tr>
             <tr>
               <td><strong>지원 출력 언어/플랫폼</strong></td>
@@ -145,7 +145,7 @@
             <tr>
               <td><strong>보안 및 코드 소유권</strong></td>
               <td>원격 호스팅 UI 툴은 외부 서버 전송 필요</td>
-              <td class="highlight-row">로컬(127.0.0.1:3741) 전용 작동 · 경로 탈출 403 차단 · 소유권 100% 고객 귀속</td>
+              <td class="highlight-row">로컬(127.0.0.1:3741) 전용 작동 · 경로 탈출 403 차단 · 소유권 전액 고객 귀속</td>
             </tr>
           </tbody>
         </table>
@@ -168,14 +168,14 @@
             <tr class="highlight-row">
               <td><strong>네이버 스마트스토어</strong><br><code>GRIDPIN-PRO-KR-V1</code></td>
               <td>크롬 MV3 확장 + 로컬 브리지 CLI + VS Code 확장 + 4대 언어 합성 + 한국어 가이드 (<code>DH-</code> 키 무인 자동 발송, 최대 3대 기기)</td>
-              <td><strong>₩99,000</strong><br>(1회 영구 소장)</td>
+              <td><strong>₩39,000</strong><br>(1회 영구 소장)</td>
               <td><a href="https://smartstore.naver.com/dhlabs-official/products/13888020698" target="_blank" rel="noopener" data-track-cta="gridpin_smartstore_table">스마트스토어 구매 →</a></td>
             </tr>
             <tr>
               <td><strong>국내 크몽 (Kmong)</strong><br><code>#872785</code></td>
-              <td>Standard(₩49,000) · Deluxe Pro(₩99,000) · Enterprise/Team(₩149,000) 3단계 맞춤 선택 (<code>KMONG-</code> 키 무인 발급)</td>
-              <td><strong>₩49,000 ~ ₩149,000</strong></td>
-              <td><span>크몽 서비스 #872785 (검수 심사 중)</span></td>
+              <td>Standard(₩39,000) · Deluxe Pro(₩99,000) · Enterprise/Team(₩149,000) 3단계 맞춤 선택 (<code>KMONG-</code> 키 무인 발급)</td>
+              <td><strong>₩39,000 ~ ₩149,000</strong></td>
+              <td><a href="https://kmong.com/gig/872785" target="_blank" rel="noopener" data-track-cta="gridpin_kmong_table">크몽 바로 구매 →</a></td>
             </tr>
             <tr>
               <td><strong>Gumroad Global Perpetual</strong><br><code>gridpin-pro</code></td>
@@ -201,14 +201,19 @@
         <p>네. 구매 즉시 수령하는 <code>gridpin-customer-bundle-v1.0.0.zip</code> 압축 해제 후 크롬 <code>chrome://extensions</code>에서 '개발자 모드'를 켜고 '압축해제된 확장 프로그램을 로드합니다'로 <code>extension/</code> 폴더를 선택하면 60초 안에 활성화됩니다.</p>
         <h3>Q2. 로컬 코드 파일에 직접 덮어쓰다가 원본이 손상되지 않나요?</h3>
         <p>로컬 브리지(<code>node cli/bridge-server.mjs</code>, <code>127.0.0.1:3741</code>)는 패치를 반영하기 직전에 반드시 <code>.gridpin_backups/</code> 폴더에 <code>*.bak</code> 스냅샷을 생성합니다. 또한 작업 프로젝트 폴더 바깥 경로(<code>.env</code>, <code>../</code> 등) 접근은 HTTP 403으로 원천 차단됩니다.</p>
-        <h3>Q3. GridPin으로 수정·생성한 UI 코드의 저작권은 누구에게 있나요?</h3>
-        <p>100% 구매 고객 소유입니다. 생성한 React, SwiftUI, Flutter, CSS 코드는 상용 SaaS 및 외주 프로젝트에 제한 없이 배포할 수 있습니다.</p>
+        <h3>Q3. GridPin으로 수정·생성한 UI 코드의 저작권과 재발급·환불 정책은?</h3>
+        <p>전적으로 구매 고객 소유입니다. 생성한 React, SwiftUI, Flutter, CSS 코드는 상용 SaaS 및 외주 프로젝트에 제한 없이 배포할 수 있습니다. 또한 1PC/3대 기기 영구 라이선스는 PC 교체나 포맷 시 <a href="mailto:dhlabs_biz@naver.com">dhlabs_biz@naver.com</a> 또는 <code>010-5696-9006</code>으로 주문번호를 알려주시면 무상 재발급해 드리며, 작동 불량 시 30일 전액 환불을 지원합니다.</p>
       </div>
+    </section>
+
+    <section class="card card--paper" aria-label="라이선스 및 환불 신뢰 안내">
+      <h3>1PC 무상 재발급 · 30일 환불 · 고객지원</h3>
+      <p>결제 즉시 다운로드 번들과 시리얼 키가 발송되며, PC 교체·OS 포맷 시 무상 키 재발급 및 30일 이내 환불 문의는 <a href="mailto:dhlabs_biz@naver.com">dhlabs_biz@naver.com</a> · <code>010-5696-9006</code>으로 바로 접수하실 수 있습니다.</p>
     </section>
 
     <footer class="footer">
       <p><strong>공급사</strong>: 디에이치랩스 (DH Labs) · 사업자등록번호 <code>610-16-92926</code> · 수석 아키텍트 김동형 (Donghyeong Kim)</p>
-      <p><strong>공식 문의</strong>: <a href="mailto:dhlabs_biz@naver.com">dhlabs_biz@naver.com</a> · <a href="blog/gridpin-en.html">English Blog Guide</a> · <a href="index.html">DH Labs 공식 스토어 홈</a></p>
+      <p><strong>공식 문의</strong>: <a href="mailto:dhlabs_biz@naver.com">dhlabs_biz@naver.com</a> · <code>010-5696-9006</code> · <a href="refund.html">환불 정책</a> · <a href="blog/gridpin-en.html">English Blog Guide</a> · <a href="index.html">DH Labs 공식 스토어 홈</a></p>
     </footer>
   </main>
 
@@ -253,7 +258,7 @@
           {
             "@type": "Offer",
             "name": "GridPin SmartStore Domestic Perpetual (GRIDPIN-PRO-KR-V1)",
-            "price": "99000",
+            "price": "39000",
             "priceCurrency": "KRW",
             "url": "https://smartstore.naver.com/dhlabs-official/products/13888020698"
           },

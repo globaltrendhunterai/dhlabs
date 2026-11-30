@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DocSync IDE v0.2.0 — Local-First Multi-Document Consistency Sandbox (.xlsx, .hwpx, .pptx, .docx)</title>
-  <meta name="description" content="Official DH Labs DocSync IDE v0.2.0 hub. Cross-check .xlsx, .hwpx, .pptx, and .docx in under 3000ms inside an offline Shadow Sandbox with Pure Rust XLOOKUP/INDEX/MATCH/SUMPRODUCT, surgical table cell edits, 0% silent overwrites, and 7-PII masking ($39 USD / 49,000 KRW).">
+  <meta name="description" content="Official DH Labs DocSync IDE v0.2.0 hub. Cross-check .xlsx, .hwpx, .pptx, and .docx in under 3000ms inside an offline Shadow Sandbox with Pure Rust XLOOKUP/INDEX/MATCH/SUMPRODUCT, surgical table cell edits, 0% silent overwrites, and 7-PII masking ($39 USD / 29,000 KRW SmartStore · 49,000 KRW Kmong).">
   <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/docsync.html">
   <link rel="alternate" hreflang="en-US" href="https://globaltrendhunterai.github.io/dhlabs/docsync.html">
   <link rel="alternate" hreflang="x-default" href="https://globaltrendhunterai.github.io/dhlabs/docsync.html">
@@ -62,7 +62,7 @@
         </p>
         <div class="hero-actions">
           <a class="btn-primary" data-track-cta="docsync_gumroad_hero" href="https://dhlabs.gumroad.com/l/docsync-ide?utm_source=dhlabs_web&amp;utm_medium=cta&amp;utm_campaign=docsync_v020" target="_blank" rel="noopener">Get DocSync IDE on Gumroad ($39)</a>
-          <a class="btn-secondary" data-track-cta="docsync_smartstore_hero" href="https://smartstore.naver.com/dhlabs-official/products/13897532268" target="_blank" rel="noopener">Korea Store (49,000 KRW)</a>
+          <a class="btn-secondary" data-track-cta="docsync_smartstore_hero" href="https://smartstore.naver.com/dhlabs-official/products/13897532268" target="_blank" rel="noopener">Korea Store (29,000 KRW Special)</a>
           <a class="link-secondary" href="blog/docsync-en.html">Read Technical Guide →</a>
         </div>
         <p style="font-size:12.5px; color:var(--muted);">
@@ -139,7 +139,7 @@
             <tr>
               <td><strong>Data Privacy &amp; AI Gate</strong></td>
               <td>Uploads unredacted client quotes to remote servers</td>
-              <td class="highlight-row">100% offline core engine; optional Cloud BYOK redacts 7 PII categories locally</td>
+              <td class="highlight-row">Fully offline core engine; optional Cloud BYOK redacts 7 PII categories locally</td>
             </tr>
           </tbody>
         </table>
@@ -176,14 +176,14 @@
             <tr>
               <td><strong>Naver SmartStore (Korea Pro 1-PC)</strong><br><code>DOCSYNC-IDE-PRO-V2</code></td>
               <td>Automated email dispatch with Korean bundle ZIP (<code>17.7 MB</code>) and unique <code>DSYNC1-</code> offline Ed25519 key (<code>#13897532268</code>)</td>
-              <td><strong>49,000 KRW</strong><br>(One-time)</td>
+              <td><strong>29,000 KRW</strong><br>(SmartStore Special)</td>
               <td><a href="https://smartstore.naver.com/dhlabs-official/products/13897532268" target="_blank" rel="noopener" data-track-cta="docsync_smartstore_table">Buy on SmartStore →</a></td>
             </tr>
             <tr>
               <td><strong>Kmong (Korea Multi-Seat Options)</strong><br><code>#879567</code></td>
-              <td>Standard Pro 1-PC (49,000 KRW) · Deluxe Team 5-PC (149,000 KRW) · Premium Team 10-PC (249,000 KRW) — Review pending</td>
+              <td>Standard Pro 1-PC (49,000 KRW) · Deluxe Team 5-PC (149,000 KRW) · Premium Team 10-PC (249,000 KRW) — Live now</td>
               <td><strong>49,000 ~ 249,000 KRW</strong></td>
-              <td><span>Kmong Gig #879567 (In Review)</span></td>
+              <td><a href="https://kmong.com/gig/879567" target="_blank" rel="noopener" data-track-cta="docsync_kmong_table">Buy on Kmong →</a></td>
             </tr>
           </tbody>
         </table>
@@ -194,12 +194,17 @@
       <h2>Frequently Asked Questions (FAQ)</h2>
       <div class="card">
         <h3>Does DocSync IDE work completely offline without any OpenAI, Claude, or Gemini key?</h3>
-        <p>Yes. All file parsing, formula evaluation, contradiction detection, surgical table cell patching, and backup commits run 100% locally in Rust with zero internet connection or AI API keys required.</p>
+        <p>Yes. All file parsing, formula evaluation, contradiction detection, surgical table cell patching, and backup commits run fully locally in Rust with zero internet connection or AI API keys required.</p>
         <h3>How does surgical table editing avoid overwriting duplicate prices elsewhere in a document?</h3>
         <p>DocSync IDE v0.2.0 indexes every visual cell by exact XML coordinates <code>(table_index, row_index, col_index)</code> across <code>.hwpx</code> and <code>.docx</code> tables, replacing only the targeted cell and leaving matching text in other rows untouched.</p>
-        <h3>What is the refund policy?</h3>
-        <p>DH Labs offers a 100% refund within 30 days for verifiable software defects or platform incompatibilities via <code>dhlabs_biz@naver.com</code>.</p>
+        <h3>What are the license transfer &amp; refund policies?</h3>
+        <p>1-PC perpetual licenses include free key re-issuance on hardware replacement or OS reinstall, plus a full refund within 30 days for verifiable software defects or platform incompatibilities via <code>dhlabs_biz@naver.com</code> or <code>010-5696-9006</code> (<a href="refund.html">Refund Policy</a>).</p>
       </div>
+    </section>
+
+    <section class="card card--paper" aria-label="License and Support Trust Box">
+      <h3>1-PC Free Re-Issuance · 30-Day Refund · Support</h3>
+      <p>Instant email dispatch on SmartStore/Kmong/Gumroad with free license transfer when changing PCs. Support &amp; refund requests: <a href="mailto:dhlabs_biz@naver.com">dhlabs_biz@naver.com</a> · <code>010-5696-9006</code>.</p>
     </section>
 
     <footer class="footer">
@@ -249,7 +254,7 @@
         "author": { "@id": "https://globaltrendhunterai.github.io/dhlabs/#founder" },
         "offers": [
           { "@type": "Offer", "name": "DocSync IDE Pro 1-PC Perpetual (Gumroad)", "price": "39.00", "priceCurrency": "USD", "url": "https://dhlabs.gumroad.com/l/docsync-ide" },
-          { "@type": "Offer", "name": "DocSync IDE Pro 1-PC Perpetual (SmartStore DOCSYNC-IDE-PRO-V2)", "price": "49000", "priceCurrency": "KRW", "url": "https://smartstore.naver.com/dhlabs-official/products/13897532268" }
+          { "@type": "Offer", "name": "DocSync IDE Pro 1-PC Perpetual (SmartStore DOCSYNC-IDE-PRO-V2)", "price": "29000", "priceCurrency": "KRW", "url": "https://smartstore.naver.com/dhlabs-official/products/13897532268" }
         ]
       },
       {
@@ -275,7 +280,7 @@
         "@type": "FAQPage",
         "@id": "https://globaltrendhunterai.github.io/dhlabs/docsync.html#faq",
         "mainEntity": [
-          { "@type": "Question", "name": "Does DocSync IDE work completely offline without any OpenAI, Claude, or Gemini key?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. All file parsing, formula evaluation, contradiction detection, surgical table cell patching, and backup commits run 100% locally in Rust with zero internet connection or AI API keys required." } },
+          { "@type": "Question", "name": "Does DocSync IDE work completely offline without any OpenAI, Claude, or Gemini key?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. All file parsing, formula evaluation, contradiction detection, surgical table cell patching, and backup commits run fully locally in Rust with zero internet connection or AI API keys required." } },
           { "@type": "Question", "name": "How does surgical table editing avoid overwriting duplicate prices elsewhere in a document?", "acceptedAnswer": { "@type": "Answer", "text": "DocSync IDE v0.2.0 indexes every visual cell by exact XML coordinates (table_index, row_index, col_index) across .hwpx and .docx tables, replacing only the targeted cell." } }
         ]
       }
