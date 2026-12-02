@@ -75,7 +75,7 @@ AutoFlow(오토플로우)는 디에이치랩스(DH Labs, 대표 김동형, 사�
 - **Apple Developer ID**: `GSKY37R7XV`
 - **Official Storefront URLs**: `https://globaltrendhunterai.github.io/dhlabs/` | `https://globaltrendhunterai.github.io/dhlabs/`
 - **GitHub & Global Channels**: `https://github.com/globaltrendhunterai` | `https://dhlabs.gumroad.com`
-- **Contact & Technical Support**: `dhlabs_biz@naver.com` / `+82-10-8503-6232`
+- **Contact & Technical Support**: `dhlabs_biz@naver.com`
 - **Address**: 경상남도 김해시 번화1로 168, 1006동 402호 (Republic of Korea)
 
 ## iOS App Store Official 8-Language SEO & GEO Blogs (TaxDrive & AgriLedger)
