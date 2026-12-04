@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korea Arrival Guide: Airport, Subway, Taxi &amp; Tax Refund Basics — KoreaGo</title>
+  <meta name="description" content="A one-page checklist for your first hours in Korea: ICN airport arrival steps, offline subway maps, essential local apps, K-ETA reminder and tax-refund basics, summarized from the KoreaGo app.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/guides/korea-arrival-guide-en.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Korea Arrival Guide: Airport, Subway, Taxi & Tax Refund Basics">
+  <meta property="og:description" content="Google Maps walking directions not working in Seoul? Start with this one-page arrival checklist.">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/guides/korea-arrival-guide-en.html">
+  <meta property="og:type" content="article">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <style>
+    :root {
+      --paper: #EAE6DF;
+      --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D;
+      --emerald-border: rgba(255, 255, 255, 0.14);
+      --mint: #34D399;
+      --orange: #EA580C;
+      --ink: #0F241D;
+      --muted: #4B5563;
+      --card-white: #F7F4EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      
+      overflow-wrap: break-word;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(234, 230, 223, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(15, 36, 29, 0.12);
+    }
+    .topbar__inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.2);
+    }
+    .topbar__hub {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(15, 36, 29, 0.2);
+      background: #FFFFFF;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 24px 18px 56px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--emerald);
+      color: #F7F4EE;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+    h1 { font-size: 27px; line-height: 1.28; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .lead { font-size: 15px; color: var(--muted); margin-bottom: 22px; }
+    .card-dark {
+      background: linear-gradient(160deg, #132C24 0%, var(--emerald) 100%);
+      color: #F3F4F6;
+      border: 1px solid var(--emerald-border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 18px 34px rgba(15, 36, 29, 0.18);
+    }
+    .card-light {
+      background: var(--card-white);
+      border: 1px solid rgba(15, 36, 29, 0.14);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 24px rgba(15, 36, 29, 0.06);
+    }
+    .sec-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--orange);
+      margin-bottom: 6px;
+    }
+    h2 { font-size: 19px; line-height: 1.35; margin-bottom: 12px; }
+    .self-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      margin-top: 12px;
+      border-radius: 12px;
+      background: rgba(52, 211, 153, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #A7F3D0;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .step-list { list-style: none; display: grid; gap: 12px; }
+    .step-item {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 36, 29, 0.12);
+      border-radius: 14px;
+      padding: 15px;
+    }
+    .step-num {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .step-item h3 { font-size: 15.5px; margin-bottom: 6px; }
+    .step-item p { font-size: 14px; color: var(--muted); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: rgba(15, 36, 29, 0.08);
+      color: var(--emerald);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .card-dark code { background: rgba(255, 255, 255, 0.12); color: #A7F3D0; }
+    .sec-pills { display: grid; gap: 10px; margin-top: 10px; }
+    .sec-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .sec-pill strong { color: var(--mint); display: block; margin-bottom: 3px; }
+    .cta-panel {
+      background: linear-gradient(145deg, #0F241D 0%, #1B3B30 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      border: 1px solid rgba(234, 88, 12, 0.45);
+    }
+    .cta-panel h2 { color: #FFFFFF; margin-bottom: 8px; }
+    .cta-panel p { font-size: 14px; color: #D1FAE5; margin-bottom: 18px; }
+    .btn-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 50px;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15.5px;
+      border-radius: 12px;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+    .btn-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      color: #D1FAE5;
+      border: 1px solid rgba(209, 250, 229, 0.3);
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    footer { margin-top: 24px; text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="../index.html" class="brand"><span class="brand-dot"></span><span>DH Labs · KoreaGo Guide</span></a>
+      <a href="https://apps.apple.com/app/id6781612570" class="topbar__hub" target="_blank" rel="noopener">View the app</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="pill"><span class="pill-dot"></span>Reel comment 'SEOUL' · one-page guide</div>
+    <h1>First hours in Korea:<br>airport, subway, taxi &amp; local apps</h1>
+    <p class="lead">
+      This page summarizes information included in the KoreaGo app (Transit, Guide and Home tabs). Rules, fares and terminals can change, so double-check official sources before you fly.
+    </p>
+
+    <section class="card-dark">
+      <span class="sec-tag">STEP 01 · MAPS</span>
+      <h2>If Google Maps shows no walking route</h2>
+      <div class="sec-pills">
+        <div class="sec-pill"><strong>What we saw</strong>When we requested walking directions between two Seoul locations in Google Maps, it replied that the search "appears to be outside our current coverage area for walking."</div>
+        <div class="sec-pill"><strong>Local map apps</strong>KoreaGo's essential-apps list recommends Naver Map for transit and walking directions, and the pre-trip checklist includes installing Naver Map or Kakao Map.</div>
+      </div>
+    </section>
+
+    <section class="card-light">
+      <span class="sec-tag">STEP 02 · AIRPORT</span>
+      <h2>Incheon arrival steps (as shown in the app)</h2>
+      <ol class="step-list">
+        <li class="step-item"><span class="step-num">T1</span><h3>Terminal 1 arrivals</h3><p>Follow the Arrivals signs after deplaning. Gates 101–132 require a shuttle train. Then quarantine (Q-Code or paper form), immigration, baggage claim on 1F, customs, and exits A–F into the arrivals lobby.</p></li>
+        <li class="step-item"><span class="step-num">T2</span><h3>Terminal 2 arrivals</h3><p>Most arrivals connect on 3F; follow the blue Arrivals signs, pass quarantine, take the escalator to immigration on 2F, collect bags at carousels 1–10 on 1F, then exit through E/F after customs.</p></li>
+      </ol>
+    </section>
+
+    <section class="card-dark">
+      <span class="sec-tag">STEP 03 · GETTING AROUND</span>
+      <h2>Subway, taxi and cards</h2>
+      <div class="sec-pills">
+        <div class="sec-pill"><strong>Offline subway maps</strong>The app includes route maps and station lists for Seoul, Busan, Daegu, Daejeon and Gwangju.</div>
+        <div class="sec-pill"><strong>Taxi</strong>Kakao T is listed as an essential app for hailing a taxi in English; the app also includes large-text taxi and allergy cards you can show.</div>
+        <div class="sec-pill"><strong>T-money</strong>The checklist lists a T-money transit card (convenience stores or the airport) and some cash for street food.</div>
+      </div>
+    </section>
+
+    <section class="card-light">
+      <span class="sec-tag">STEP 04 · BEFORE YOU FLY</span>
+      <h2>Quick checklist</h2>
+      <ol class="step-list">
+        <li class="step-item"><span class="step-num">Docs</span><h3>Passport, e-ticket, hotel voucher</h3><p>The app checklist notes a passport with at least six months of validity, plus K-ETA for eligible countries only. Confirm requirements for your nationality on official government sites.</p></li>
+        <li class="step-item"><span class="step-num">Phone</span><h3>Data and apps</h3><p>SIM / eSIM / pocket Wi-Fi, a power bank, and Naver Map or Kakao Map installed.</p></li>
+        <li class="step-item"><span class="step-num">Money</span><h3>Cards, cash and tax refund</h3><p>Bring a card that works overseas. KoreaGo also includes a VAT tax-refund calculator for receipts of KRW 15,000 or more and a KRW exchange-rate calculator; always confirm refund rules at the point of purchase.</p></li>
+      </ol>
+    </section>
+
+    <section class="cta-panel">
+      <h2>See it in the KoreaGo app</h2>
+      <p>Offline subway maps, airport arrival steps and more in one app</p>
+      <a href="https://apps.apple.com/app/id6781612570" class="btn-cta" target="_blank" rel="noopener">View KoreaGo on the App Store</a>
+    </section>
+
+    <footer>DH Labs Engineering · KoreaGo Travel Guide · Inquiries: dhlabs_biz@naver.com</footer>
+  </main>
+</body>
+</html>
