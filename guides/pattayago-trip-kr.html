@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>파타야 썽태우 노선 · 동선 · 도착 후 2시간 체크 가이드 — PattayaGo</title>
+  <meta name="description" content="파타야 자유여행 전에 알아두면 좋은 썽태우 3대 노선, 1일·3일 동선 구성법, 도착 후 2시간 체크리스트와 주의할 사기 유형을 한 장으로 정리한 가이드입니다.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/guides/pattayago-trip-kr.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="파타야 썽태우 노선 · 동선 · 도착 후 2시간 체크 가이드">
+  <meta property="og:description" content="지도 앱만 보다 헤매지 않도록 썽태우 노선, 추천 동선, 입국 후 체크리스트를 한 장으로.">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/guides/pattayago-trip-kr.html">
+  <meta property="og:type" content="article">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <style>
+    :root {
+      --paper: #EAE6DF;
+      --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D;
+      --emerald-border: rgba(255, 255, 255, 0.14);
+      --mint: #34D399;
+      --orange: #EA580C;
+      --ink: #0F241D;
+      --muted: #4B5563;
+      --card-white: #F7F4EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(234, 230, 223, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(15, 36, 29, 0.12);
+    }
+    .topbar__inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.2);
+    }
+    .topbar__hub {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(15, 36, 29, 0.2);
+      background: #FFFFFF;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 24px 18px 56px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--emerald);
+      color: #F7F4EE;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+    h1 { font-size: 27px; line-height: 1.28; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .lead { font-size: 15px; color: var(--muted); margin-bottom: 22px; }
+    .card-dark {
+      background: linear-gradient(160deg, #132C24 0%, var(--emerald) 100%);
+      color: #F3F4F6;
+      border: 1px solid var(--emerald-border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 18px 34px rgba(15, 36, 29, 0.18);
+    }
+    .card-light {
+      background: var(--card-white);
+      border: 1px solid rgba(15, 36, 29, 0.14);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 24px rgba(15, 36, 29, 0.06);
+    }
+    .sec-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--orange);
+      margin-bottom: 6px;
+    }
+    h2 { font-size: 19px; line-height: 1.35; margin-bottom: 12px; }
+    .self-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      margin-top: 12px;
+      border-radius: 12px;
+      background: rgba(52, 211, 153, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #A7F3D0;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .step-list { list-style: none; display: grid; gap: 12px; }
+    .step-item {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 36, 29, 0.12);
+      border-radius: 14px;
+      padding: 15px;
+    }
+    .step-num {
+      display: inline-block;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .step-item h3 { font-size: 15.5px; margin-bottom: 6px; }
+    .step-item p { font-size: 14px; color: var(--muted); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: rgba(15, 36, 29, 0.08);
+      color: var(--emerald);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .card-dark code { background: rgba(255, 255, 255, 0.12); color: #A7F3D0; }
+    .sec-pills { display: grid; gap: 10px; margin-top: 10px; }
+    .sec-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .sec-pill strong { color: var(--mint); display: block; margin-bottom: 3px; }
+    .cta-panel {
+      background: linear-gradient(145deg, #0F241D 0%, #1B3B30 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      border: 1px solid rgba(234, 88, 12, 0.45);
+    }
+    .cta-panel h2 { color: #FFFFFF; margin-bottom: 8px; }
+    .cta-panel p { font-size: 14px; color: #D1FAE5; margin-bottom: 18px; }
+    .btn-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 50px;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15.5px;
+      border-radius: 12px;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+    .btn-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      color: #D1FAE5;
+      border: 1px solid rgba(209, 250, 229, 0.3);
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    footer { margin-top: 24px; text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="../index.html" class="brand"><span class="brand-dot"></span><span>DH Labs · PattayaGo 가이드</span></a>
+      <a href="https://pattayago-web.vercel.app/blog/ko" class="topbar__hub" target="_blank" rel="noopener">앱 소개 보기</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="pill"><span class="pill-dot"></span>릴스 댓글 '파타야' 전용 · 한 장 가이드</div>
+    <h1>파타야 지도만 보다 헤매지 않도록<br>썽태우 · 동선 · 도착 후 2시간 정리</h1>
+    <p class="lead">
+      아래 내용은 PattayaGo 앱 안에 들어 있는 안내(이동 · 일정 · 가이드 탭)를 한 장으로 요약한 것입니다. 요금과 노선은 현지 상황에 따라 달라질 수 있으니 출발 전 한 번 더 확인하세요.
+    </p>
+
+    <section class="card-dark">
+      <span class="sec-tag">STEP 01 · 이동 탭 요약</span>
+      <h2>썽태우 3대 노선 한눈에 보기</h2>
+      <div class="sec-pills">
+        <div class="sec-pill"><strong>① 해변 노선</strong>파타야 해변(비치로드)과 세컨로드를 시계 반대 방향으로 순환하는 대표 노선입니다. 앱 안내 기준 기본 요금은 10바트대입니다.</div>
+        <div class="sec-pill"><strong>② 나클루아 노선</strong>돌고래 상에서 나클루아 수산시장과 진실의 성전 방향으로 올라가는 북부 노선입니다.</div>
+        <div class="sec-pill"><strong>③ 좀티엔 노선</strong>세컨로드와 남파타야 도로 교차로 인근에서 출발해 좀티엔 비치로 가는 남부 노선입니다. 거리가 멀어 다른 노선보다 오래 걸립니다.</div>
+      </div>
+      <p style="font-size:13.5px; color:#D1FAE5; margin-top:12px;">그랩/볼트 같은 앱 택시, 방콕 에까마이 직행 버스, 수완나품 공항 셔틀 안내도 이동 탭에서 확인할 수 있습니다.</p>
+    </section>
+
+    <section class="card-light">
+      <span class="sec-tag">STEP 02 · 일정 탭 요약</span>
+      <h2>동선은 이렇게 나눠 보세요</h2>
+      <ol class="step-list">
+        <li class="step-item"><span class="step-num">1일 핵심</span><h3>하루에 하이라이트만</h3><p>파타야 비치, 진실의 성전, 워킹 스트리트 등 핵심만 하루에 돌아보는 코스(약 12시간).</p></li>
+        <li class="step-item"><span class="step-num">3일 완벽</span><h3>휴양 + 액티비티 + 밤문화</h3><p>해변 휴양, 해양 액티비티, 진실의 성전, 밤문화까지 균형 있게 경험하는 3일 코스.</p></li>
+        <li class="step-item"><span class="step-num">5일 휴양</span><h3>느긋한 휴양 코스</h3><p>일정 사이 여유를 두는 5일 휴양형 코스. 앱에서는 내 일정 탭으로 직접 편집할 수도 있습니다.</p></li>
+      </ol>
+    </section>
+
+    <section class="card-dark">
+      <span class="sec-tag">STEP 03 · 가이드 탭 요약</span>
+      <h2>도착 후 2시간 · 출발 전 체크</h2>
+      <div class="sec-pills">
+        <div class="sec-pill"><strong>출발 전 체크</strong>비자 · 서류 · eSIM · 보험 · 카드를 먼저 정리합니다.</div>
+        <div class="sec-pill"><strong>공항 · 입국</strong>입국 심사 · 세관 · SIM · 첫 현금 · 필수 앱 순서로 확인합니다.</div>
+        <div class="sec-pill"><strong>도착 후 2시간</strong>시간대별 상세 체크리스트로 첫 2시간을 정리합니다.</div>
+        <div class="sec-pill"><strong>돈 · 결제 · 전압, 주의할 사기</strong>환전과 결제, 전압 기본 정보와 현지에서 자주 알려진 사기 유형 예방 팁을 앱에서 볼 수 있습니다.</div>
+      </div>
+    </section>
+
+    <section class="card-light">
+      <span class="sec-tag">STEP 04 · OFFLINE</span>
+      <h2>인터넷이 불안정해도 열리는 구조</h2>
+      <p style="font-size:14px; color:var(--muted);">PattayaGo는 오프라인 우선(offline-first) 구조로, 큐레이션된 60곳 장소 정보와 기사에게 보여주는 태국어 목적지 카드가 앱 안에 담겨 있습니다.</p>
+    </section>
+
+    <section class="cta-panel">
+      <h2>PattayaGo 앱 확인하기</h2>
+      <p>썽태우 노선 · 추천 동선 · 입국 체크를 앱 하나에서</p>
+      <a href="https://apps.apple.com/app/id6796990195" class="btn-cta" target="_blank" rel="noopener">App Store에서 PattayaGo 보기</a>
+      <a href="https://pattayago-web.vercel.app/blog/ko" class="btn-sub" target="_blank" rel="noopener">한국어 상세 소개 페이지</a>
+    </section>
+
+    <footer>DH Labs Engineering · PattayaGo Travel Guide · Inquiries: dhlabs_biz@naver.com</footer>
+  </main>
+</body>
+</html>
