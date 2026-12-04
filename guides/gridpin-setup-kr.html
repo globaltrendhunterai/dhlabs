@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GridPin 60초 실전 세팅 가이드 — Cursor · Claude Code UI 핀포인트 수정</title>
+  <meta name="description" content="바이브코딩할 때 말로만 UI 수정을 지시하다 레이아웃이 깨진다면? GridPin 12컬럼+8pt 자석 스냅과 번호 핀 리뷰로 1줄만 패치하는 60초 세팅 가이드입니다.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/guides/gridpin-setup-kr.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="GridPin 60초 실전 세팅 가이드 (릴스 댓글 '핀' 전용 자료)">
+  <meta property="og:description" content="실행 중인 localhost 화면 위에 12컬럼 그리드를 띄우고, 마우스로 끌어다 놓고, 번호 핀 1개만 꽂아 1줄 패치하는 실전 가이드.">
+  <meta property="og:image" content="https://globaltrendhunterai.github.io/dhlabs/og-gridpin.png">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/guides/gridpin-setup-kr.html">
+  <meta property="og:type" content="article">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <style>
+    :root {
+      --paper: #EAE6DF;
+      --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D;
+      --emerald-soft: #17352B;
+      --emerald-border: rgba(255, 255, 255, 0.14);
+      --mint: #34D399;
+      --orange: #EA580C;
+      --orange-soft: #FFF7ED;
+      --ink: #0F241D;
+      --muted: #4B5563;
+      --card-white: #F7F4EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(234, 230, 223, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(15, 36, 29, 0.12);
+    }
+    .topbar__inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.2);
+    }
+    .topbar__hub {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(15, 36, 29, 0.2);
+      background: #FFFFFF;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 18px 56px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--emerald);
+      color: #F7F4EE;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 16px rgba(15, 36, 29, 0.16);
+    }
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .lead {
+      font-size: 15.5px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .card-dark {
+      background: linear-gradient(160deg, #132C24 0%, var(--emerald) 100%);
+      color: #F3F4F6;
+      border: 1px solid var(--emerald-border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 18px 34px rgba(15, 36, 29, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+    .card-light {
+      background: var(--card-white);
+      border: 1px solid rgba(15, 36, 29, 0.14);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 24px rgba(15, 36, 29, 0.06);
+    }
+    .sec-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 6px;
+    }
+    h2 {
+      font-size: 19px;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .vs-box {
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 14px;
+    }
+    .vs-bad {
+      background: rgba(239, 68, 68, 0.11);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      color: #FEE2E2;
+    }
+    .vs-good {
+      background: rgba(52, 211, 153, 0.11);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      color: #D1FAE5;
+    }
+    .vs-box strong { display: block; margin-bottom: 4px; font-size: 14.5px; }
+    .step-list { list-style: none; display: grid; gap: 12px; }
+    .step-item {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 36, 29, 0.12);
+      border-radius: 14px;
+      padding: 15px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .step-item h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .step-item p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: rgba(15, 36, 29, 0.08);
+      color: var(--emerald);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .card-dark code {
+      background: rgba(255, 255, 255, 0.12);
+      color: #A7F3D0;
+    }
+    .kbd-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .kbd-card {
+      background: var(--emerald);
+      color: #FFFFFF;
+      border-radius: 12px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .kbd-key {
+      display: inline-block;
+      min-width: 34px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--orange);
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+    .kbd-card span {
+      display: block;
+      font-size: 12px;
+      color: #D1FAE5;
+      line-height: 1.35;
+    }
+    .prompt-box {
+      position: relative;
+      background: #091712;
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: 14px;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #E5E7EB;
+      white-space: pre-wrap;
+      margin: 12px 0;
+    }
+    .copy-btn {
+      width: 100%;
+      min-height: 46px;
+      border: none;
+      border-radius: 12px;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .copy-btn:active { transform: scale(0.98); }
+    .copy-btn.copied { background: #059669; }
+    .checklist { list-style: none; display: grid; gap: 8px; margin-top: 12px; }
+    .checklist li {
+      font-size: 14px;
+      padding-left: 24px;
+      position: relative;
+      color: var(--ink);
+    }
+    .checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--orange);
+      font-weight: 900;
+    }
+    .sec-pills {
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .sec-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .sec-pill strong { color: var(--mint); display: block; margin-bottom: 3px; }
+    .cta-panel {
+      background: linear-gradient(145deg, #0F241D 0%, #1B3B30 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      border: 1px solid rgba(234, 88, 12, 0.45);
+      box-shadow: 0 20px 40px rgba(15, 36, 29, 0.24);
+    }
+    .cta-panel h2 { color: #FFFFFF; margin-bottom: 8px; }
+    .cta-panel p { font-size: 14px; color: #D1FAE5; margin-bottom: 18px; }
+    .btn-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 50px;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15.5px;
+      border-radius: 12px;
+      text-decoration: none;
+      margin-bottom: 10px;
+      box-shadow: 0 10px 22px rgba(234, 88, 12, 0.35);
+    }
+    .btn-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      color: #D1FAE5;
+      border: 1px solid rgba(209, 250, 229, 0.3);
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    @media (max-width: 460px) {
+      h1 { font-size: 24px; }
+      .kbd-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>DH Labs · GridPin 실전 가이드</span>
+      </a>
+      <a href="../gridpin.html" class="topbar__hub">제품 소개 보기</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="pill"><span class="pill-dot"></span>릴스 댓글 '핀' 전용 · 60초 세팅 가이드</div>
+    <h1>말로 5턴 싸우던 UI 수정,<br>화면 위에서 끌어놓고 핀 1개로 끝내는 법</h1>
+    <p class="lead">
+      Cursor·Claude Code로 웹앱을 만들 때 채팅으로 "버튼만 조금 오른쪽으로"라고 적으면 좌표가 없어서 옆 헤더와 멀쩡한 코드까지 같이 흔들립니다. 아래 순서대로 <strong>GridPin</strong>을 실행 중인 localhost 화면에 바로 띄워보세요.
+    </p>
+
+    <!-- Section 1 -->
+    <section class="card-dark">
+      <span class="sec-tag">STEP 01 · WHY IT BREAKS</span>
+      <h2>왜 AI한테 말로 시키면 화면이 다 깨질까요?</h2>
+      <p style="font-size:14px; color:#D1FAE5;">
+        텍스트 프롬프트에는 정확한 픽셀 좌표와 주변 컬럼 기준이 빠져 있어, LLM이 관련 없는 DOM 계층까지 추측으로 덮어쓰기 때문입니다.
+      </p>
+      <div class="vs-grid">
+        <div class="vs-box vs-bad">
+          <strong>[×] 말로만 위치 수정 지시</strong>
+          "결제 버튼 조금만 오른쪽으로 옮겨줘" ➔ 좌표·기준선 없음 ➔ 옆 헤더 밀림 · 코드 100줄 덮어쓰기 발생
+        </div>
+        <div class="vs-box vs-good">
+          <strong>[✓] GridPin 12컬럼 + 8pt 스냅 + 핀 리뷰</strong>
+          실행 중인 화면에서 직접 8pt 단위로 배치 후 번호 핀 1개만 지정 ➔ 딱 바뀐 1줄만 타겟 패치 · <code>.bak</code> 자동 백업
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="card-light">
+      <span class="sec-tag">STEP 02 · 60-SECOND SETUP</span>
+      <h2>60초 실전 세팅 3단계</h2>
+      <ol class="step-list">
+        <li class="step-item">
+          <span class="step-num">1단계 · 로컬 브리지 실행</span>
+          <h3>Windows 1클릭 또는 macOS CLI 실행</h3>
+          <p>
+            • <strong>Windows</strong>: 폴더 안 <code>Start_GridPin_Windows.bat</code> 더블클릭 (Node.js가 없으면 공식 런타임을 자동 구성해 <code>http://127.0.0.1:3741</code> 시작, 종료 시 <code>Stop_GridPin_Windows.bat</code>)<br>
+            • <strong>macOS / 개발자</strong>: 터미널에서 <code>npx gridpin</code> 또는 <code>npm start</code> 실행
+          </p>
+        </li>
+        <li class="step-item">
+          <span class="step-num">2단계 · 크롬 확장 로드</span>
+          <h3>Chrome 개발자 모드로 <code>/extension</code> 연결</h3>
+          <p>
+            Chrome 주소창에 <code>chrome://extensions</code> 입력 후 우측 상단 <strong>개발자 모드 ON</strong> ➔ <strong>압축해제된 확장 프로그램을 로드합니다</strong> 클릭 ➔ GridPin 폴더의 <code>/extension</code> 선택
+          </p>
+        </li>
+        <li class="step-item">
+          <span class="step-num">3단계 · localhost HUD 조작</span>
+          <h3>내 앱 화면(<code>localhost:3000</code>, <code>5173</code> 등)에서 바로 사용</h3>
+          <p>
+            실행 중인 웹 화면 하단에 <strong>GridPin HUD</strong>가 뜹니다. 아래 3개 단축키만 기억하면 됩니다.
+          </p>
+          <div class="kbd-row">
+            <div class="kbd-card">
+              <div class="kbd-key">G</div>
+              <span>12컬럼 시각<br>그리드 ON/OFF</span>
+            </div>
+            <div class="kbd-card">
+              <div class="kbd-key">C</div>
+              <span>요소 클릭 후<br>번호 핀 꽂기</span>
+            </div>
+            <div class="kbd-card">
+              <div class="kbd-key">Esc</div>
+              <span>선택 해제 및<br>핸들 숨기기</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="card-light">
+      <span class="sec-tag">STEP 03 · PROMPT &amp; CHECKLIST</span>
+      <h2>복붙용 AI UI 수정 체크리스트 &amp; 프롬프트</h2>
+      <p style="font-size:14px; color:var(--muted);">
+        핀을 꽂기 전 Cursor/Claude Code 채팅에 아래 가드 프롬프트를 함께 붙여두면 주변 컴포넌트가 밀리는 사고를 막을 수 있습니다.
+      </p>
+      <pre class="prompt-box" id="promptText">[GridPin Pin Review #1 적용 규칙]
+1. 지정된 타겟 셀렉터와 8pt 스냅 좌표(Delta 값)만 수정할 것
+2. 인접한 헤더, 네비게이션, 형제 컴포넌트 레이아웃은 0px 유지
+3. 전체 파일 재작성 금지 — 변경 필요한 최소 1~3줄 diff만 제안할 것
+4. 패치 직전 .gridpin_backups/*.bak 스냅샷 생성 확인 후 반영</pre>
+      <button type="button" class="copy-btn" id="copyBtn">프롬프트 1초 복사하기</button>
+
+      <ul class="checklist">
+        <li>드래그 전 <code>G</code> 키로 12컬럼 가이드와 8pt 정렬선 확인했나요?</li>
+        <li>수정할 버튼/카드에만 <code>C</code> 키로 Pin #1을 꽂아 범위를 잠갔나요?</li>
+        <li>패치 직후 화면이 어긋나면 <code>.gridpin_backups/</code> 백업으로 즉시 복구되나요?</li>
+      </ul>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="card-dark">
+      <span class="sec-tag">STEP 04 · SAFETY &amp; ROLLBACK</span>
+      <h2>.bak 1초 자동 복구 · 로컬 루프백 보안</h2>
+      <div class="sec-pills">
+        <div class="sec-pill">
+          <strong>127.0.0.1 로컬 루프백 전용</strong>
+          브리지 서버는 외부 네트워크에 열리지 않으며 내 PC 루프백(<code>127.0.0.1:3741</code>)에서만 통신합니다.
+        </div>
+        <div class="sec-pill">
+          <strong>프로젝트 루트 이탈 차단 (Path Traversal Guard)</strong>
+          정규화된 경로 검증으로 작업 중인 프로젝트 폴더 밖 파일 접근을 차단합니다.
+        </div>
+        <div class="sec-pill">
+          <strong>원자적 파일 반영 + .gridpin_backups/ 자동 스냅샷</strong>
+          모든 패치 직전 <code>.bak</code> 스냅샷이 자동 생성되어 실수해도 1클릭 롤백으로 바로 되돌립니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="cta-panel">
+      <h2>바로 내 프로젝트에 GridPin 연결하기</h2>
+      <p>Windows 원클릭 실행팩 + macOS CLI + Chrome 확장 전체 패키지 안내</p>
+      <a href="https://smartstore.naver.com/dhlabs-official/products/13888020698" class="btn-cta" target="_blank" rel="noopener">
+        공식 스마트스토어에서 GridPin 확인하기
+      </a>
+      <a href="../gridpin.html" class="btn-sub">GridPin 전체 기능 &amp; 프레임워크 변환 상세 보기</a>
+    </section>
+
+    <footer>
+      DH Labs Engineering · Local-First Visual Finisher Guide · Inquiries: dhlabs_biz@naver.com
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('copyBtn');
+      var textEl = document.getElementById('promptText');
+      if (!btn || !textEl) return;
+      btn.addEventListener('click', function () {
+        var txt = textEl.textContent || '';
+        function done() {
+          btn.textContent = '복사 완료! Cursor / Claude에 바로 붙여넣으세요';
+          btn.classList.add('copied');
+          setTimeout(function () {
+            btn.textContent = '프롬프트 1초 복사하기';
+            btn.classList.remove('copied');
+          }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(done).catch(done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = txt;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
