@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoloCraft iOS — 1-Minute Contractor Invoice &amp; Job Estimate Guide</title>
+  <meta name="description" content="Create clean PDF estimates and invoices for solo trades, repair jobs, and freelance work—right from your truck.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/guides/solocraft-guide-en.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="SoloCraft iOS — 1-Minute Contractor Invoice &amp; Job Estimate Guide">
+  <meta property="og:description" content="Create clean PDF estimates and invoices for solo trades, repair jobs, and freelance work—right from your truck.">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/guides/solocraft-guide-en.html">
+  <meta property="og:type" content="article">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <style>
+    :root {
+      --paper: #EAE6DF; --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D; --emerald-border: rgba(255, 255, 255, 0.14);
+      --mint: #34D399; --orange: #EA580C; --ink: #0F241D; --muted: #4B5563; --card-white: #F7F4EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      color: var(--ink); background-color: var(--paper);
+      background-image: linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+                        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px; line-height: 1.65; overflow-x: hidden;
+      word-break: keep-all; overflow-wrap: break-word;
+    }
+    .topbar { position: sticky; top: 0; z-index: 30; background: rgba(234, 230, 223, 0.92);
+              backdrop-filter: blur(10px); border-bottom: 1px solid rgba(15, 36, 29, 0.12); }
+    .topbar__inner { max-width: 680px; margin: 0 auto; padding: 12px 18px;
+                     display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: var(--ink); text-decoration: none; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.2); }
+    .topbar__hub { font-size: 13px; font-weight: 700; color: var(--emerald); text-decoration: none;
+                   padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(15, 36, 29, 0.2); background: #FFFFFF; }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 24px 18px 56px; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; background: var(--emerald); color: #F7F4EE;
+            font-size: 12px; font-weight: 700; padding: 6px 13px; border-radius: 999px; margin-bottom: 14px; }
+    .pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+    h1 { font-size: 27px; line-height: 1.28; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .lead { font-size: 15px; color: var(--muted); margin-bottom: 22px; }
+    .card-dark { background: linear-gradient(160deg, #132C24 0%, var(--emerald) 100%); color: #F3F4F6;
+                 border: 1px solid var(--emerald-border); border-radius: 18px; padding: 20px; margin-bottom: 18px;
+                 box-shadow: 0 18px 34px rgba(15, 36, 29, 0.18); }
+    .card-light { background: var(--card-white); border: 1px solid rgba(15, 36, 29, 0.14);
+                  border-radius: 18px; padding: 20px; margin-bottom: 18px; box-shadow: 0 10px 24px rgba(15, 36, 29, 0.06); }
+    .sec-tag { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: 0.04em;
+               text-transform: uppercase; color: var(--mint); margin-bottom: 8px; }
+    .card-light .sec-tag { color: var(--orange); }
+    h2 { font-size: 19px; line-height: 1.35; margin-bottom: 12px; }
+    .steps { list-style: none; display: grid; gap: 12px; }
+    .steps li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; font-size: 14.5px; }
+    .step-num { width: 26px; height: 26px; border-radius: 999px; background: rgba(52, 211, 153, 0.16); color: var(--mint);
+                font-weight: 800; font-size: 12.5px; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+    .checklist { list-style: none; display: grid; gap: 10px; font-size: 14.5px; }
+    .checklist li { padding-left: 22px; position: relative; }
+    .checklist li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--orange); font-weight: 900; }
+    .cta-box { display: grid; gap: 10px; margin-top: 14px; }
+    .btn { display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 15px; padding: 14px 18px; border-radius: 12px; }
+    .btn-primary { background: var(--orange); color: #FFFFFF; }
+    .btn-secondary { background: #FFFFFF; color: var(--emerald); border: 1.5px solid rgba(15, 36, 29, 0.22); }
+    .foot { margin-top: 26px; font-size: 12.5px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="../index.html"><span class="brand-dot"></span><span>DH Labs</span></a>
+      <a class="topbar__hub" href="../index.html">All Tools</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="pill"><span class="pill-dot"></span><span>DM Exclusive 1-Page Guide · SoloCraft iOS</span></div>
+    <h1>1-Minute Contractor Invoice &amp; Job Estimate Guide</h1>
+    <p class="lead">Create clean PDF estimates and invoices for solo trades, repair jobs, and freelance work—right from your truck.</p>
+    <section class="card-dark">
+      <span class="sec-tag">STEP 1–3 · QUICK START</span>
+      <h2>How to Use SoloCraft iOS in 3 Steps</h2>
+      <ol class="steps">
+          <li><span class="step-num">1</span><span>Add your business info once and pick line items (labor hours, materials, callout fee).</span></li>
+          <li><span class="step-num">2</span><span>Preview tax, deposit, and balance due automatically before sending.</span></li>
+          <li><span class="step-num">3</span><span>Export a crisp PDF invoice and share via Messages, Mail, or AirDrop on the spot.</span></li>
+      </ol>
+    </section>
+    <section class="card-light">
+      <span class="sec-tag">KEY CHECKLIST</span>
+      <h2>3 Things to Know Before Starting</h2>
+      <ul class="checklist">
+          <li>100% offline—send invoices right after finishing a job even without office software.</li>
+          <li>No monthly SaaS subscription eating into solo contractor margins.</li>
+          <li>Keeps paid vs unpaid job history organized in one clean local list.</li>
+      </ul>
+      <div class="cta-box">
+        <a class="btn btn-primary" href="https://apps.apple.com/us/app/id6795770086" target="_blank" rel="noopener">Download SoloCraft on App Store</a>
+        <a class="btn btn-secondary" href="../index.html">All DH Labs Apps</a>
+      </div>
+    </section>
+    <p class="foot">DH Labs · Official 1-Page Setup &amp; Verification Guide</p>
+  </main>
+</body>
+</html>

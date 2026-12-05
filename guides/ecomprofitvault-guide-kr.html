@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcomProfitVault KR — ROAS 350%인데 통장은 적자? 셀러 진짜 순이익 검산 가이드</title>
+  <meta name="description" content="광고비·플랫폼 수수료·배송비·반품률·부가세를 한 번에 반영해 손익분기 ROAS와 실제 통장 순이익을 0.01초 만에 확인합니다.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/guides/ecomprofitvault-guide-kr.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="EcomProfitVault KR — ROAS 350%인데 통장은 적자? 셀러 진짜 순이익 검산 가이드">
+  <meta property="og:description" content="광고비·플랫폼 수수료·배송비·반품률·부가세를 한 번에 반영해 손익분기 ROAS와 실제 통장 순이익을 0.01초 만에 확인합니다.">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/guides/ecomprofitvault-guide-kr.html">
+  <meta property="og:type" content="article">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <style>
+    :root {
+      --paper: #EAE6DF; --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D; --emerald-border: rgba(255, 255, 255, 0.14);
+      --mint: #34D399; --orange: #EA580C; --ink: #0F241D; --muted: #4B5563; --card-white: #F7F4EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      color: var(--ink); background-color: var(--paper);
+      background-image: linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+                        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px; line-height: 1.65; overflow-x: hidden;
+      word-break: keep-all; overflow-wrap: break-word;
+    }
+    .topbar { position: sticky; top: 0; z-index: 30; background: rgba(234, 230, 223, 0.92);
+              backdrop-filter: blur(10px); border-bottom: 1px solid rgba(15, 36, 29, 0.12); }
+    .topbar__inner { max-width: 680px; margin: 0 auto; padding: 12px 18px;
+                     display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: var(--ink); text-decoration: none; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.2); }
+    .topbar__hub { font-size: 13px; font-weight: 700; color: var(--emerald); text-decoration: none;
+                   padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(15, 36, 29, 0.2); background: #FFFFFF; }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 24px 18px 56px; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; background: var(--emerald); color: #F7F4EE;
+            font-size: 12px; font-weight: 700; padding: 6px 13px; border-radius: 999px; margin-bottom: 14px; }
+    .pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+    h1 { font-size: 27px; line-height: 1.28; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .lead { font-size: 15px; color: var(--muted); margin-bottom: 22px; }
+    .card-dark { background: linear-gradient(160deg, #132C24 0%, var(--emerald) 100%); color: #F3F4F6;
+                 border: 1px solid var(--emerald-border); border-radius: 18px; padding: 20px; margin-bottom: 18px;
+                 box-shadow: 0 18px 34px rgba(15, 36, 29, 0.18); }
+    .card-light { background: var(--card-white); border: 1px solid rgba(15, 36, 29, 0.14);
+                  border-radius: 18px; padding: 20px; margin-bottom: 18px; box-shadow: 0 10px 24px rgba(15, 36, 29, 0.06); }
+    .sec-tag { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: 0.04em;
+               text-transform: uppercase; color: var(--mint); margin-bottom: 8px; }
+    .card-light .sec-tag { color: var(--orange); }
+    h2 { font-size: 19px; line-height: 1.35; margin-bottom: 12px; }
+    .steps { list-style: none; display: grid; gap: 12px; }
+    .steps li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; font-size: 14.5px; }
+    .step-num { width: 26px; height: 26px; border-radius: 999px; background: rgba(52, 211, 153, 0.16); color: var(--mint);
+                font-weight: 800; font-size: 12.5px; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+    .checklist { list-style: none; display: grid; gap: 10px; font-size: 14.5px; }
+    .checklist li { padding-left: 22px; position: relative; }
+    .checklist li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--orange); font-weight: 900; }
+    .cta-box { display: grid; gap: 10px; margin-top: 14px; }
+    .btn { display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 15px; padding: 14px 18px; border-radius: 12px; }
+    .btn-primary { background: var(--orange); color: #FFFFFF; }
+    .btn-secondary { background: #FFFFFF; color: var(--emerald); border: 1.5px solid rgba(15, 36, 29, 0.22); }
+    .foot { margin-top: 26px; font-size: 12.5px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="../index.html"><span class="brand-dot"></span><span>DH Labs</span></a>
+      <a class="topbar__hub" href="../index.html">전체 도구 보기</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="pill"><span class="pill-dot"></span><span>DM 전용 1페이지 가이드 · EcomProfitVault KR</span></div>
+    <h1>ROAS 350%인데 통장은 적자? 셀러 진짜 순이익 검산 가이드</h1>
+    <p class="lead">광고비·플랫폼 수수료·배송비·반품률·부가세를 한 번에 반영해 손익분기 ROAS와 실제 통장 순이익을 0.01초 만에 확인합니다.</p>
+    <section class="card-dark">
+      <span class="sec-tag">STEP 1–3 · 60초 실전 순서</span>
+      <h2>EcomProfitVault KR 핵심 사용 순서</h2>
+      <ol class="steps">
+          <li><span class="step-num">1</span><span>EcomProfitVault 오프라인 시뮬레이터에 판매가, 매입원가, 배송비, 수수료, 반품률을 입력합니다.</span></li>
+          <li><span class="step-num">2</span><span>광고 ROAS 슬라이더를 움직여 내 상품의 진짜 손익분기 ROAS(BE-ROAS)를 확인합니다.</span></li>
+          <li><span class="step-num">3</span><span>원가 수식이 빠진 공유용 엑셀과 내 PC 백업용 마스터 엑셀을 버튼 하나로 추출합니다.</span></li>
+      </ol>
+    </section>
+    <section class="card-light">
+      <span class="sec-tag">핵심 체크리스트</span>
+      <h2>사용 전 알아두면 좋은 3가지</h2>
+      <ul class="checklist">
+          <li>매출 ROAS만 보고 광고비를 늘리면 수수료·반품비 때문에 팔수록 적자가 날 수 있습니다.</li>
+          <li>1PC 오프라인 HTML 도구로 내 원가 데이터가 외부 서버로 유출되지 않습니다.</li>
+          <li>신상품 런칭 전 최소 판매가와 최대 허용 광고비를 미리 잠글 때 필수입니다.</li>
+      </ul>
+      <div class="cta-box">
+        <a class="btn btn-primary" href="https://smartstore.naver.com/dhlabs-official/products/13863037562" target="_blank" rel="noopener">공식 스마트스토어에서 EcomProfitVault 확인</a>
+        <a class="btn btn-secondary" href="../autoflow.html">전체 셀러 도구 보기</a>
+      </div>
+    </section>
+    <p class="foot">DH Labs · Official 1-Page Setup &amp; Verification Guide</p>
+  </main>
+</body>
+</html>
