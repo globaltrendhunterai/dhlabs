@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FormulaVault KR 실전 가이드 — 100% 오프라인 조향 포뮬러 금고 &amp; IFRA 51차 검증</title>
+  <meta name="description" content="향수 배합비와 CAS 번호, 배치 원가, IFRA 51차 안전 한도를 클라우드 유출 없이 아이폰 내에서 100% 오프라인으로 관리하는 FormulaVault 가이드입니다.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/guides/formulavault-guide-kr.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="FormulaVault KR — 100% 오프라인 조향 포뮬러 금고 & IFRA 51차 검증">
+  <meta property="og:description" content="향수 배합비와 IFRA 안전 한도를 아이폰 내에서 오프라인으로 검증하세요.">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/guides/formulavault-guide-kr.html">
+  <meta property="og:type" content="article">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <style>
+    :root { --paper:#EAE6DF; --paper-line:rgba(15,36,29,0.065); --emerald:#0F241D; --emerald-border:rgba(255,255,255,0.14); --mint:#34D399; --orange:#EA580C; --ink:#0F241D; --muted:#4B5563; --card-white:#F7F4EE; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo",sans-serif; color:var(--ink); background-color:var(--paper); background-image:linear-gradient(to right,var(--paper-line) 1px,transparent 1px),linear-gradient(to bottom,var(--paper-line) 1px,transparent 1px); background-size:32px 32px; line-height:1.65; overflow-x:hidden; word-break:keep-all; overflow-wrap:break-word; }
+    .topbar { position:sticky; top:0; z-index:30; background:rgba(234,230,223,0.92); backdrop-filter:blur(10px); border-bottom:1px solid rgba(15,36,29,0.12); }
+    .topbar__inner { max-width:680px; margin:0 auto; padding:12px 18px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand { display:inline-flex; align-items:center; gap:8px; font-weight:800; font-size:14px; color:var(--ink); text-decoration:none; }
+    .brand-dot { width:10px; height:10px; border-radius:50%; background:var(--orange); box-shadow:0 0 0 3px rgba(234,88,12,0.2); }
+    .topbar__hub { font-size:13px; font-weight:700; color:var(--emerald); text-decoration:none; padding:6px 12px; border-radius:999px; border:1px solid rgba(15,36,29,0.2); background:#FFF; }
+    .wrap { max-width:680px; margin:0 auto; padding:24px 18px 56px; }
+    .pill { display:inline-flex; align-items:center; gap:6px; background:var(--emerald); color:#F7F4EE; font-size:12px; font-weight:700; padding:6px 13px; border-radius:999px; margin-bottom:14px; }
+    .pill-dot { width:7px; height:7px; border-radius:50%; background:var(--orange); }
+    h1 { font-size:27px; line-height:1.28; letter-spacing:-0.03em; margin-bottom:12px; }
+    .lead { font-size:15px; color:var(--muted); margin-bottom:22px; }
+    .card-dark { background:linear-gradient(160deg,#132C24 0%,var(--emerald) 100%); color:#F3F4F6; border:1px solid var(--emerald-border); border-radius:18px; padding:20px; margin-bottom:18px; box-shadow:0 18px 34px rgba(15,36,29,0.18); }
+    .card-light { background:var(--card-white); border:1px solid rgba(15,36,29,0.14); border-radius:18px; padding:20px; margin-bottom:18px; box-shadow:0 10px 24px rgba(15,36,29,0.06); }
+    .sec-tag { display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:0.04em; text-transform:uppercase; color:var(--mint); margin-bottom:8px; }
+    .card-light .sec-tag { color:var(--orange); }
+    h2 { font-size:19px; line-height:1.35; margin-bottom:12px; }
+    .steps { list-style:none; display:grid; gap:12px; }
+    .steps li { display:grid; grid-template-columns:28px 1fr; gap:10px; align-items:start; font-size:14.5px; }
+    .step-num { width:26px; height:26px; border-radius:999px; background:rgba(52,211,153,0.16); color:var(--mint); font-weight:800; font-size:12.5px; display:flex; align-items:center; justify-content:center; margin-top:2px; }
+    .checklist { list-style:none; display:grid; gap:10px; font-size:14.5px; }
+    .checklist li { padding-left:22px; position:relative; }
+    .checklist li::before { content:"✓"; position:absolute; left:0; top:0; color:var(--orange); font-weight:900; }
+    .cta-box { display:grid; gap:10px; margin-top:14px; }
+    .btn { display:block; text-align:center; text-decoration:none; font-weight:800; font-size:15px; padding:14px 18px; border-radius:12px; }
+    .btn-primary { background:var(--orange); color:#FFF; }
+    .btn-secondary { background:#FFF; color:var(--emerald); border:1.5px solid rgba(15,36,29,0.22); }
+    .foot { margin-top:26px; font-size:12.5px; color:var(--muted); text-align:center; }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar__inner"><a class="brand" href="../index.html"><span class="brand-dot"></span><span>DH Labs</span></a><a class="topbar__hub" href="../index.html">전체 도구 보기</a></div></header>
+  <main class="wrap">
+    <div class="pill"><span class="pill-dot"></span><span>DM 전용 1페이지 가이드 · FormulaVault KR</span></div>
+    <h1>향수 배합비 보호 &amp; IFRA 51차 안전 한도 오프라인 검증 가이드</h1>
+    <p class="lead">엑셀 수식이 깨지거나 클라우드에 레시피가 유출될 걱정 없이, 원료 CAS 번호·희석률·부향률·배치 원가와 IFRA 51차 규제 기준을 아이폰 내에서 즉시 확인합니다.</p>
+    <section class="card-dark">
+      <span class="sec-tag">STEP 1–3 · 60초 실전 순서</span>
+      <h2>원료 등록부터 IFRA 적합 리포트 출력까지</h2>
+      <ol class="steps">
+        <li><span class="step-num">1</span><span>보유 향료와 천연 에센셜 오일의 CAS 번호, 희석률(DPG/에탄올), 그램당 단가를 1회 등록합니다.</span></li>
+        <li><span class="step-num">2</span><span>포뮬러 배합비와 완제품 부향률(예: EDP 18.0%), 목표 배치 중량(10g~250g)을 선택해 디지털 저울(Tare) 모드로 계량합니다.</span></li>
+        <li><span class="step-num">3</span><span>IFRA 51차 카테고리별(Cat 4 향수 등) 허용 한도 초과 물질을 자동 감지하고, 적합 인증서(PDF)와 원가표(CSV)를 내보냅니다.</span></li>
+      </ol>
+    </section>
+    <section class="card-light">
+      <span class="sec-tag">조향 실무 체크리스트</span>
+      <h2>배합 전 반드시 점검할 3가지</h2>
+      <ul class="checklist">
+        <li>시나믹알데하이드(Cinnamaldehyde)·오크모스 등 고위험 제한 물질의 완제품 최종 농도를 IFRA 51차 기준으로 자동 검산합니다.</li>
+        <li>100% 오프라인 로컬 저장으로 브랜드 고유 어코드와 배합비가 외부 서버로 전송되지 않습니다.</li>
+        <li>샘플 10g 테스트에서 본 생산 250g·500g 배치로 스케일링할 때 병·박스·라벨·에탄올 원가까지 함께 산출합니다.</li>
+      </ul>
+      <div class="cta-box">
+        <a class="btn btn-primary" href="https://apps.apple.com/kr/app/id6796941530" target="_blank" rel="noopener">App Store에서 FormulaVault 다운로드</a>
+        <a class="btn btn-secondary" href="../blog/formulavault-ko.html">FormulaVault 상세 설명서 보기</a>
+      </div>
+    </section>
+    <p class="foot">DH Labs · Official 1-Page Setup &amp; Verification Guide</p>
+  </main>
+</body>
+</html>
