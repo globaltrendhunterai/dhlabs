@@ -271,3 +271,12 @@ AutoFlow(오토플로우)는 디에이치랩스(DH Labs, 대표 김동형, 사�
 - [French Guide](https://globaltrendhunterai.github.io/dhlabs/blog/neartask-fr.html)
 - [Italian Guide](https://globaltrendhunterai.github.io/dhlabs/blog/neartask-it.html)
 - [Portuguese Guide](https://globaltrendhunterai.github.io/dhlabs/blog/neartask-pt.html)
+
+## BYOK Chrome Extensions (Local-First, $19 One-Time Each)
+- [DH Labs BYOK Hub](https://globaltrendhunterai.github.io/dhlabs/byok.html): 6 local-first Chrome MV3 AI extensions (zero vendor server upload, Gemini free tier / OpenAI / Claude / OpenRouter / local Ollama).
+- [SheetBatch BYOK](https://dhlabs.gumroad.com/l/sheetbatch-byok): Process 25 Spreadsheet Rows Per Call Locally | [Setup Guide](https://globaltrendhunterai.github.io/dhlabs/guides/sheetbatch-setup-en.html)
+- [TriKey BYOK](https://dhlabs.gumroad.com/l/trikey-byok): Compare 3 AI Models Side-by-Side + Alt+A Overlay | [Setup Guide](https://globaltrendhunterai.github.io/dhlabs/guides/trikey-setup-en.html)
+- [ClipTable BYOK](https://dhlabs.gumroad.com/l/cliptable-byok): Turn YouTube Captions & Web Pages into Clean Tables | [Setup Guide](https://globaltrendhunterai.github.io/dhlabs/guides/cliptable-setup-en.html)
+- [DualSub BYOK](https://dhlabs.gumroad.com/l/dualsub-byok): Batch Translate SRT/VTT with Glossary Lock & CPS QA | [Setup Guide](https://globaltrendhunterai.github.io/dhlabs/guides/dualsub-setup-en.html)
+- [ReceiptGrid BYOK](https://dhlabs.gumroad.com/l/receiptgrid-byok): Drag Receipt & PDF Invoice Folders Straight to Excel | [Setup Guide](https://globaltrendhunterai.github.io/dhlabs/guides/receiptgrid-setup-en.html)
+- [ReviewReply BYOK](https://dhlabs.gumroad.com/l/reviewreply-byok): Score Batch Reviews, Flag Sarcasm & Draft Replies | [Setup Guide](https://globaltrendhunterai.github.io/dhlabs/guides/reviewreply-setup-en.html)

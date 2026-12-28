@@ -868,6 +868,976 @@
       "trustManifest": {
         "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim)"
       }
+    },
+    {
+      "id": "sheetbatch-byok",
+      "name": "SheetBatch BYOK",
+      "description": "Instead of pasting 500 messy Excel rows into chat and hitting silent cutoffs, pack 25 rows per API call directly inside your browser with pause/resume checkpoints.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/sheetbatch-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/sheetbatch-setup-en.html"
+    },
+    {
+      "id": "trikey-byok",
+      "name": "TriKey BYOK",
+      "description": "Stop juggling three browser tabs. Send one prompt to up to three models simultaneously with an AI Judge 1-line verdict, plus a Shadow DOM Alt+A translate/reply shortcut on any page.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/trikey-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/trikey-setup-en.html"
+    },
+    {
+      "id": "cliptable-byok",
+      "name": "ClipTable BYOK",
+      "description": "Skip messy timestamp copy-pastes and expiring credit pools. Convert YouTube captions, HTML tables, and web articles into editable grids, Notion Markdown, CSV, or native .xlsx.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/cliptable-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/cliptable-setup-en.html"
+    },
+    {
+      "id": "dualsub-byok",
+      "name": "DualSub BYOK",
+      "description": "Auto-captions mangle idioms and break line pacing. Load multiple .srt/.vtt/.sbv/.json3 files, lock a terminology glossary, flag fast CPS and overlaps, and sync dual subs over YouTube.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/dualsub-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/dualsub-setup-en.html"
+    },
+    {
+      "id": "receiptgrid-byok",
+      "name": "ReceiptGrid BYOK",
+      "description": "Bypass 3-file daily chat upload caps. Drag entire folders of PDF invoices, PNG/JPG receipts, and text logs into 3 accounting Excel schemas with automatic duplicate flags.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/receiptgrid-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/receiptgrid-setup-en.html"
+    },
+    {
+      "id": "reviewreply-byok",
+      "name": "ReviewReply BYOK",
+      "description": "Catch 2-star sarcastic 'amazing shipping' reviews before an auto-responder thanks them. Score CSV/XLSX exports locally, rank urgency, check banned words, and draft 4 brand tones.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/reviewreply-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/reviewreply-setup-en.html"
+    }
+  ],
+  "items": [],
+  "products": [
+    {
+      "identifier": "urn:air:dhlabs.github.io:llms:summary",
+      "displayName": "AutoFlow AI Context Summary (llms.txt)",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/llms.txt",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/llms.txt",
+      "representativeQueries": [
+        "What is AutoFlow Commerce Engine AF-ENG-CORE 3-tier architecture and how does its Lv.1~Lv.4 cumulative modules with 35% BYOK AI discount work?",
+        "AutoFlow(오토플로우) AF-ENG-CORE 3계층 단일 창구와 Lv.1~Lv.4 상위 합본 모듈(BYOK 월 ₩19,000/$15~) 가격표는?",
+        "How does AutoFlow AF-ENG-CORE deploy 0.5KB 60-second heartbeat defense cartridges locally on 127.0.0.1?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:llms:full-knowledge-base",
+      "displayName": "AutoFlow Full Bilingual Technical & Pricing Knowledge Base (llms-full.txt)",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/llms-full.txt",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/llms-full.txt",
+      "representativeQueries": [
+        "How does the 70% Safety Factor Rate Governor & Local Disk Overflow Spool-Resume Dam prevent HTTP 429 bans?",
+        "How does the 127ms Non-LLM Deterministic Self-Healing Engine repair API schema drift?",
+        "How does the 4-Stage Cyber Deception & Tarpit Sentinel protect local licenses under Info-Comm Network Act Art. 48?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:catalog:workflow-menu-board",
+      "displayName": "AutoFlow 150 Single-Edition Workflow Catalog (WORKFLOW_MENU_BOARD.html)",
+      "type": "application/ai-catalog+json",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/WORKFLOW_MENU_BOARD.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/WORKFLOW_MENU_BOARD.html",
+      "representativeQueries": [
+        "Which single-edition e-commerce workflows are available for Naver SmartStore, Coupang Wing, Cafe24, and Shopify?",
+        "What is the price of a single perpetual workflow package in KRW and USD?",
+        "How does the 1-second one-click Mac/Windows local launcher work?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:simulator:chaos-sandbox",
+      "displayName": "AutoFlow 127ms Self-Healing & 70% Spool-Resume Chaos Sandbox (chaos_sandbox.html)",
+      "type": "application/agent-card+json",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/chaos_sandbox.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/chaos_sandbox.html",
+      "representativeQueries": [
+        "How can I test 127ms self-healing against HTTP 429 rate limits and 504 gateway timeouts?",
+        "How does the 1-Won 4-Way Settlement Reconciliation Engine isolate ledger discrepancies?",
+        "Where is the live demo video (demo.mp4) showing AutoFlow's autonomous recovery?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:commerce:checkout-portal",
+      "displayName": "AutoFlow Official Dual-Gateway Checkout Portal (checkout.html)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/checkout.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/checkout.html",
+      "representativeQueries": [
+        "How do I purchase an AutoFlow single workflow or 30/90/365-day Resident Autonomous Defense Engine pass in KRW or USD?",
+        "What is the price difference between Managed Mode and Developer MCP Mode?",
+        "What are the 3-stage fair prorated refund policy terms?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:oneshot:setup-capsules-15sku",
+      "displayName": "OneShot Setup Capsule — 15 Individual 1-Click Initial Setup Installers (oneshot.html)",
+      "type": "application/ai-catalog+json",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/oneshot.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/oneshot.html",
+      "representativeQueries": [
+        "How do I set up ComfyUI, Kohya_ss/FluxGym, RVC/Applio, Claude Code MCP, OpenClaw, WhisperX, SD WebUI Forge/Flux, Open WebUI RAG, Wan 2.1 Video, F5-TTS, Cursor/Windsurf MCP, UVR5/Demucs, Firecrawl MCP, Twenty CRM, or Listmonk + Reacher in 1 click without CUDA or C++ build errors?",
+        "How does the MacMiniMasterMinter ToFU Inode + Machine-UUID lock and hardware-locked single-use post-verify auto-cleanup setup installer work?",
+        "Where can I buy individual OneShot Setup Capsules on Gumroad ($29/$39 USD), Naver SmartStore (#13858840987 ~ #13865187401), or Kmong (#858577 ~ #860668)?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:taxdrive:8lang-blog-suite",
+      "displayName": "TaxDrive iOS App (id6831875465) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://taxdrive-web.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/taxdrive-en.html",
+      "representativeQueries": [
+        "TaxDrive 국세청 별지 제30호의5서식 업무용승용차 운행기록부 자동 복원",
+        "TaxDrive IRS Schedule C & Finanzamt Fahrtenbuch Bluetooth mileage tracker"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6831875465)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:agriledger:8lang-blog-suite",
+      "displayName": "AgriLedger iOS App (id6798988857) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://agriledger-web-iota.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/agriledger-en.html",
+      "representativeQueries": [
+        "AgriLedger 오프라인 영농일지 공익직불금 면세유 영수증 OCR 농장 세무장부",
+        "AgriLedger 100% offline farm tax ledger for IRS Schedule F, Anlage L, 青色申告, LCDPR"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6798988857)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:smartstore:af-prod-30-return-shipping-recon",
+      "displayName": "[스마트스토어 월말마감 #11 v3.1] 3,000원 이월 반품배송비 누락·다회차 3단분리 2줄묶음 대사기 단품 (AF-PROD-30 / AF-NAVER-11, ₩49,000)",
+      "type": "application/ai-catalog+json",
+      "url": "https://smartstore.naver.com/dhlabs-official/products/13862599252",
+      "alternateUrl": "https://blog.naver.com/dhlabs_official/224470576709",
+      "representativeQueries": [
+        "스마트스토어 반품배송비 선차감 후 다음 회차 정산 조정 2줄 1건 묶음 대사 자동화",
+        "스마트스토어 쿠팡 월말 마감 이월 미정산금 반품배송비 다회차 부분반품 3단분리 대사기 AF-PROD-30 #13862599252"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, SmartStore #13862599252, Kmong #859505)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:smartstore:af-prod-31-partial-return-freeship-recon",
+      "displayName": "[스마트스토어 부분반품 #12] 6,000원 조건부 무료배송 깨짐 다회차 부분반품 왕복·초도배송비 누락 대사기 단품 (AF-PROD-31 / AF-NAVER-12, ₩59,000)",
+      "type": "application/ai-catalog+json",
+      "url": "https://smartstore.naver.com/dhlabs-official/products/13863908145",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/reconflow.html",
+      "representativeQueries": [
+        "스마트스토어 다회차 부분반품 조건부 무료배송 깨짐 왕복 6000원 초도배송비 누락 정산 대사",
+        "1차 2차 부분반품 누적 잔액 무료배송 기준 미만 반품배송비 이중부과 자동 적발 AF-PROD-31 #13863908145"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, SmartStore #13863908145, Kmong #860032)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:formulavault:8lang-blog-suite",
+      "displayName": "FormulaVault iOS App (id6796941530) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://formulavault-web.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/formulavault-en.html",
+      "representativeQueries": [
+        "FormulaVault 조향사 포뮬러 금고 IFRA 51차 규제 및 배치 원가 계산기",
+        "FormulaVault 100% offline perfumer formula vault & IFRA 51st CAS calculator"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6796941530)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:therapyvault:8lang-blog-suite",
+      "displayName": "TherapyVault iOS App (id6795766557) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://therapyvault-web.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/therapyvault-en.html",
+      "representativeQueries": [
+        "TherapyVault 심리상담 차트 SOAP 노트 및 내담자 비밀보장 오프라인 금고",
+        "TherapyVault 100% offline encrypted SOAP progress notes & therapist client vault"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6795766557)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:pattayago:8lang-blog-suite",
+      "displayName": "PattayaGo iOS App (id6761708785) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://pattayago-web.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/pattayago-en.html",
+      "representativeQueries": [
+        "PattayaGo 파타야 썽태우 바트버스 노선도 및 산호섬 꼬란 오프라인 여행 가이드",
+        "PattayaGo 100% offline Pattaya Baht Bus (Songthaew) route map & Koh Larn travel guide"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6761708785)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:koreago:8lang-blog-suite",
+      "displayName": "KoreaGo iOS App (id6761708384) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://koreago-web.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/koreago-en.html",
+      "representativeQueries": [
+        "KoreaGo 외국인 한국 서울 부산 여행 오프라인 지하철 노선도 및 인천공항 입국 가이드",
+        "KoreaGo 100% offline Seoul & Busan subway map, Incheon Airport AREX, T-money & taxi flashcards"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6761708384)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:kr",
+      "displayName": "FinTreeVault Official Guide (🇰🇷 한국어 (KR · ₩)): EcomProfitVault KR: 스마트스토어·쿠팡 마진·ROAS·손익분기 트리 시뮬레이터 & 무수식 엑셀(.xlsx) 추출기",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-kr.html",
+      "inLanguage": "ko",
+      "representativeQueries": [
+        "EcomProfitVault KR: 스마트스토어·쿠팡 마진·ROAS·손익분기 트리 시뮬레이터 & 무수식 엑셀(.xlsx) 추출기",
+        "스마트스토어 마진 계산기, 쿠팡 로켓그로스 마진 엑셀, 쇼핑몰 손익분기점 시뮬레이터, 손익분기 ROAS 계산기, 무수식 엑셀 추출, 원가 수식 유출 방지, EcomProfitVault, FinTree Studio Pro"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:en",
+      "displayName": "FinTreeVault Official Guide (🇺🇸 English (US · $)): EcomProfitVault US: Amazon FBA & Shopify Profit Margin, ROAS & Break-Even Tree Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-en.html",
+      "inLanguage": "en",
+      "representativeQueries": [
+        "EcomProfitVault US: Amazon FBA & Shopify Profit Margin, ROAS & Break-Even Tree Simulator (.xlsx)",
+        "Amazon FBA profit calculator spreadsheet, Shopify margin ROAS simulator, ecommerce break-even Excel template, formula-stripped xlsx export, P&L tree model, EcomProfitVault, FinTree Studio Pro"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:jp",
+      "displayName": "FinTreeVault Official Guide (🇯🇵 日本語 (JP · ¥)): EcomProfitVault JP: 楽天市場・Amazon FBA 粗利・ROAS・損益分岐点ツリーシミュレーター（数式除去Excel出力）",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-jp.html",
+      "inLanguage": "ja",
+      "representativeQueries": [
+        "EcomProfitVault JP: 楽天市場・Amazon FBA 粗利・ROAS・損益分岐点ツリーシミュレーター（数式除去Excel出力）",
+        "楽天市場 利益計算 エクセル, Amazon FBA 粗利 シミュレーター, EC 損益分岐点 ROAS 計算, 数式削除 Excel 出力, インボイス消費税10% 計算, EcomProfitVault JP"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:uk",
+      "displayName": "FinTreeVault Official Guide (🇬🇧 English (UK · £)): EcomProfitVault UK: Amazon UK & TikTok Shop UK Profit Margin, 20% VAT & Break-Even Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-uk.html",
+      "inLanguage": "en-GB",
+      "representativeQueries": [
+        "EcomProfitVault UK: Amazon UK & TikTok Shop UK Profit Margin, 20% VAT & Break-Even Simulator (.xlsx)",
+        "Amazon UK FBA profit calculator GBP, UK VAT 20% ecommerce spreadsheet, TikTok Shop UK margin simulator, Royal Mail DPD cost calculator, formula-stripped Excel export, EcomProfitVault UK"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:de",
+      "displayName": "FinTreeVault Official Guide (🇩🇪 Deutsch (DE · €)): EcomProfitVault DE: Amazon.de & Otto Marge-, ROAS- & Break-Even-Simulator (19% MwSt & Excel-Export)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-de.html",
+      "inLanguage": "de",
+      "representativeQueries": [
+        "EcomProfitVault DE: Amazon.de & Otto Marge-, ROAS- & Break-Even-Simulator (19% MwSt & Excel-Export)",
+        "Amazon FBA Kalkulator Excel Deutsch, E-Commerce Margenrechner 19% MwSt, Otto Marktplatz Gebühren Rechner, Break-Even ROAS Simulator, Excel Export ohne Formeln, EcomProfitVault DE"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:fr",
+      "displayName": "FinTreeVault Official Guide (🇫🇷 Français (FR · €)): EcomProfitVault FR : Simulateur de Marge, ROAS & Seuil de Rentabilité Amazon.fr / Cdiscount (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-fr.html",
+      "inLanguage": "fr",
+      "representativeQueries": [
+        "EcomProfitVault FR : Simulateur de Marge, ROAS & Seuil de Rentabilité Amazon.fr / Cdiscount (.xlsx)",
+        "calculateur marge Amazon FBA Excel français, simulateur rentabilité e-commerce TVA 20%, Cdiscount Shopify marge ROAS, export Excel valeurs seules sans formules, EcomProfitVault FR"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:es",
+      "displayName": "FinTreeVault Official Guide (🇪🇸 Español (ES · €)): EcomProfitVault ES: Simulador de Margen, ROAS y Punto de Equilibrio Amazon.es / MercadoLibre (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-es.html",
+      "inLanguage": "es",
+      "representativeQueries": [
+        "EcomProfitVault ES: Simulador de Margen, ROAS y Punto de Equilibrio Amazon.es / MercadoLibre (.xlsx)",
+        "calculadora margen Amazon FBA Excel español, simulador punto de equilibrio ecommerce IVA 21%, MercadoLibre Shopify ROAS calculadora, exportar Excel solo valores sin formulas, EcomProfitVault ES"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:fintree:blog:tw",
+      "displayName": "FinTreeVault Official Guide (🇹🇼 繁體中文 (TW · NT$)): EcomProfitVault TW：蝦皮 Shopee・momo・酷澎台灣電商毛利、ROAS 與損益平衡樹狀模擬器（無公式 .xlsx 匯出）",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/fintree-tw.html",
+      "inLanguage": "zh-Hant-TW",
+      "representativeQueries": [
+        "EcomProfitVault TW：蝦皮 Shopee・momo・酷澎台灣電商毛利、ROAS 與損益平衡樹狀模擬器（無公式 .xlsx 匯出）",
+        "蝦皮賣家利潤計算機 Excel, 台灣電商毛利 ROAS 模擬器, momo 酷澎抽成計算表, 損益平衡點試算表, 移除公式 Excel 匯出, 營業稅 5% 試算, EcomProfitVault TW"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:shiftmaker:8lang-blog-suite",
+      "displayName": "ShiftMaker Pro iOS App (id6800366919) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://shiftmaker-web-ten.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/shiftmaker-en.html",
+      "representativeQueries": [
+        "ShiftMaker Pro 3교대 간호사 근무표 달력 및 매장 알바 시급 야간수당 계산기",
+        "ShiftMaker Pro 100% offline nurse shift calendar, wage presets & smart roster image export"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6800366919)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:fintree:ecom-profit-vault-us-showcase",
+      "displayName": "EcomProfitVault US ($19) — Dedicated 1-Page Product Showcase",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/ecomprofitvault.html",
+      "alternateUrl": "https://dhlabs.gumroad.com/l/ecomprofitvault-en",
+      "inLanguage": "en-US",
+      "representativeQueries": [
+        "What does EcomProfitVault US catch offline for Amazon FBA and Shopify sellers ($19 USD)?",
+        "How does EcomProfitVault US export 312 values into Excel with zero formulas leaked?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:fintree:fintree-studio-pro-showcase",
+      "displayName": "FinTree Studio Pro ($59) — Custom Financial Formula Builder Showcase",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/fintreestudio.html",
+      "alternateUrl": "https://dhlabs.gumroad.com/l/fintreestudio-en",
+      "inLanguage": "en-US",
+      "representativeQueries": [
+        "What does FinTree Studio Pro ($59 USD) open for custom financial tree decomposition and formula authoring?",
+        "How does FinTree Studio Pro differ from EcomProfitVault US Seller Edition?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:gridpin:product-hub",
+      "displayName": "GridPin v1.0 — AI Vibe-Coding Visual Finisher (₩99,000 / $79 / $12mo)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/gridpin.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/gridpin-en.html",
+      "inLanguage": "ko-KR",
+      "representativeQueries": [
+        "How does GridPin eliminate prompt loops for 20px CSS layout tweaks in Cursor and Claude Code?",
+        "What frameworks does GridPin synthesize and how does .gridpin_backups prevent local code breakage?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:tubecleanmover:product-hub",
+      "displayName": "TubeCleanMover PRO — Clean YouTube Music & Active Channel Migrator (₩8,200 / $5.99)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/tubecleanmover.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/tubecleanmover-en.html",
+      "inLanguage": "ko-KR",
+      "representativeQueries": [
+        "How do I migrate YouTube Music liked songs without copying random #shorts or 61-second clips?",
+        "How does TubeCleanMover PRO avoid the 50/day Google OAuth quota limit and exclude 0-watch dormant channels?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:puretrackmatcher:product-hub",
+      "displayName": "PureTrackMatcher PRO — Official YouTube Music Studio Audio (ATV) Playlist Matcher (₩4,900 / $5.99)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/puretrackmatcher.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/puretrackmatcher-en.html",
+      "inLanguage": "ko-KR",
+      "representativeQueries": [
+        "How do I import Spotify or Melon playlists into YouTube Music without copying concert fancams, covers, or #shorts?",
+        "How does PureTrackMatcher PRO prioritize MUSIC_VIDEO_TYPE_ATV official studio album audio using local Chrome SAPISIDHASH?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:tubeghostcleaner:product-hub",
+      "displayName": "TubeGhostCleaner PRO — YouTube 0-Watch Ghost Subscription Unsubscriber (₩8,200 / $5.99)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/tubeghostcleaner.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/tubeghostcleaner-en.html",
+      "inLanguage": "ko-KR",
+      "representativeQueries": [
+        "How do I mass unsubscribe from inactive YouTube channels without accidentally unsubscribing active favorites?",
+        "How does TubeGhostCleaner PRO cross-scan Subscriptions, Watch History, and Liked Videos locally inside Chrome MV3?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:tuberegionfixer:product-hub",
+      "displayName": "TubeRegionFixer — 1-Click YouTube & YouTube Music Country/Language Reset (₩1,500 / $1.00)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/tuberegionfixer.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/tuberegionfixer-en.html",
+      "inLanguage": "ko-KR",
+      "representativeQueries": [
+        "How do I fix stuck YouTube and YouTube Music foreign charts after travel or VPN without clearing all Chrome cookies?",
+        "How does TubeRegionFixer update gl, hl, and tz inside .youtube.com PREF cookies for KR, US, JP, and GB presets locally?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:fintree:ecom-profit-vault-10sku",
+      "displayName": "FinTreeVault & EcomProfitVault — 10 Global E-Commerce Margin/ROAS/BEP Simulators & Master Builder Pro",
+      "type": "application/ai-catalog+json",
+      "url": "https://smartstore.naver.com/dhlabs-official/products/13863037562",
+      "alternateUrl": "https://smartstore.naver.com/dhlabs-official/products/13863038228",
+      "representativeQueries": [
+        "How do I simulate 12-month e-commerce margin, ROAS, and Break-Even Point (BEP) offline and export a formula-free value-only .xlsx spreadsheet?",
+        "스마트스토어·쿠팡 마진율·손익분기점(BEP) 계산 후 세무사·동업자에게 고유 수식이 제거된 값 전용 엑셀(.xlsx)만 내보내는 방법은?",
+        "What is the difference between EcomProfitVault Seller Edition (₩19,000 / $19) and FinTree Studio Pro Master Builder (₩79,000 / $59)?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:lenstrack:8lang-blog-suite",
+      "displayName": "LensTrack iOS App (id6793011796) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://lenstrack-web-ruddy.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/lenstrack-en.html",
+      "representativeQueries": [
+        "LensTrack 콘택트렌즈 교체주기 알리미 양안 도수 처방전 기록 앱",
+        "LensTrack 100% offline contact lens replacement timer, separate left/right eye countdown & optical prescription log"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6793011796)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:ios:solocraft:8lang-blog-suite",
+      "displayName": "SoloCraft iOS App (id6795770086) — 8-Language SEO & GEO Official Blog Suite",
+      "type": "application/ai-catalog+json",
+      "url": "https://solocraft-app.vercel.app/ai-catalog.json",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/solocraft-en.html",
+      "representativeQueries": [
+        "SoloCraft 1인 시공 인테리어 도배 타일 설비 현장 사진 PDF 견적서 청구서 앱",
+        "SoloCraft 100% offline contractor PDF estimate & invoice maker with before/after job site photos and Kanban board"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6795770086)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:kr",
+      "displayName": "AgencyQuoteVault Official Guide (🇰🇷 한국어 (KR · ₩)): AgencyQuoteVault KR: 프리랜서·에이전시 외주 견적서 맨먼스(M/M)·마진·네고방어 트리 시뮬레이터 (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-kr.html",
+      "inLanguage": "ko",
+      "representativeQueries": [
+        "AgencyQuoteVault KR: 프리랜서·에이전시 외주 견적서 맨먼스(M/M)·마진·네고방어 트리 시뮬레이터 (.xlsx)",
+        "외주 견적서 양식 엑셀, 개발 견적서 맨먼스 계산기, 프리랜서 단가 계산기, 에이전시 마진율 시뮬레이터, 제경비 기술료 계산, 무수식 엑셀 추출, 원가 수식 유출 방지, AgencyQuoteVault"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:en",
+      "displayName": "AgencyQuoteVault Official Guide (🇺🇸 English (US · $)): AgencyQuoteVault US: Freelance & Agency Project Quote, Man-Month Rate Card & Margin Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-en.html",
+      "inLanguage": "en",
+      "representativeQueries": [
+        "AgencyQuoteVault US: Freelance & Agency Project Quote, Man-Month Rate Card & Margin Simulator (.xlsx)",
+        "agency project quote calculator spreadsheet, freelance rate card margin simulator, man month estimation Excel template, scope creep buffer calculator, formula-stripped xlsx client quote, AgencyQuoteVault US"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:jp",
+      "displayName": "AgencyQuoteVault Official Guide (🇯🇵 日本語 (JP · ¥)): AgencyQuoteVault JP: 受託開発・制作会社・フリーランス向け人月(M/M)見積・粗利・値引き防衛シミュレーター（数式除去Excel出力）",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-jp.html",
+      "inLanguage": "ja",
+      "representativeQueries": [
+        "AgencyQuoteVault JP: 受託開発・制作会社・フリーランス向け人月(M/M)見積・粗利・値引き防衛シミュレーター（数式除去Excel出力）",
+        "受託開発 見積書 エクセル, 人月計算 シミュレーター, フリーランス 見積 単価計算, 諸経費 技術料 粗利計算, 数式削除 Excel 出力, 源泉徴収 インボイス 計算, AgencyQuoteVault JP"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:uk",
+      "displayName": "AgencyQuoteVault Official Guide (🇬🇧 English (UK · £)): AgencyQuoteVault UK: Agency & Contractor Day-Rate / Man-Month Quote, IR35 & 20% VAT Margin Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-uk.html",
+      "inLanguage": "en-GB",
+      "representativeQueries": [
+        "AgencyQuoteVault UK: Agency & Contractor Day-Rate / Man-Month Quote, IR35 & 20% VAT Margin Simulator (.xlsx)",
+        "UK agency quote calculator GBP, contractor day rate IR35 margin spreadsheet, project profitability simulator UK VAT, scope creep reserve calculator, formula-stripped Excel quote export, AgencyQuoteVault UK"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:de",
+      "displayName": "AgencyQuoteVault Official Guide (🇩🇪 Deutsch (DE · €)): AgencyQuoteVault DE: Agentur- & Freelancer-Angebotskalkulator, Personenmonate & Margen-Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-de.html",
+      "inLanguage": "de",
+      "representativeQueries": [
+        "AgencyQuoteVault DE: Agentur- & Freelancer-Angebotskalkulator, Personenmonate & Margen-Simulator (.xlsx)",
+        "Agentur Angebotskalkulation Excel, Freelancer Stundensatz Tagessatz Rechner, Personenmonate Kalkulator Projektmarge, Rabatt Simulation Angebot, Excel Export ohne Formeln, AgencyQuoteVault DE"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:fr",
+      "displayName": "AgencyQuoteVault Official Guide (🇫🇷 Français (FR · €)): AgencyQuoteVault FR : Simulateur de Devis, TJM / Homme-Mois & Marge Agence / Freelance (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-fr.html",
+      "inLanguage": "fr",
+      "representativeQueries": [
+        "AgencyQuoteVault FR : Simulateur de Devis, TJM / Homme-Mois & Marge Agence / Freelance (.xlsx)",
+        "simulateur devis agence web Excel, calculateur TJM jour homme marge freelance, chiffrage projet informatique Excel, remise client rentabilité, export Excel valeurs seules sans formules, AgencyQuoteVault FR"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:es",
+      "displayName": "AgencyQuoteVault Official Guide (🇪🇸 Español (ES · €)): AgencyQuoteVault ES: Simulador de Presupuestos, Hombres-Mes y Margen para Agencias y Freelancers (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-es.html",
+      "inLanguage": "es",
+      "representativeQueries": [
+        "AgencyQuoteVault ES: Simulador de Presupuestos, Hombres-Mes y Margen para Agencias y Freelancers (.xlsx)",
+        "plantilla presupuesto agencia desarrollo Excel, calculadora margen proyecto freelance, estimacion horas hombre mes Excel, simulador descuento cliente, exportar Excel solo valores sin formulas, AgencyQuoteVault ES"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:agencyquote:blog:tw",
+      "displayName": "AgencyQuoteVault Official Guide (🇹🇼 繁體中文 (TW · NT$)): AgencyQuoteVault TW：自由工作者・設計與軟體外包公司專案報價、人月工時與毛利防禦樹狀模擬器（無公式 .xlsx 匯出）",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/agency-quote-tw.html",
+      "inLanguage": "zh-Hant-TW",
+      "representativeQueries": [
+        "AgencyQuoteVault TW：自由工作者・設計與軟體外包公司專案報價、人月工時與毛利防禦樹狀模擬器（無公式 .xlsx 匯出）",
+        "專案報價單範本 Excel, 軟體外包人月計算機, 自由工作者接案報價公式, 設計公司毛利試算表, 二代健保扣繳計算, 移除公式 Excel 報價單, AgencyQuoteVault TW"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:kr",
+      "displayName": "SaaSRunwayVault Official Guide (🇰🇷 한국어 (KR · ₩)): SaaSRunwayVault KR: 스타트업·SaaS·구독앱 MRR·LTV/CAC·런웨이 재무모델 트리 시뮬레이터 (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-kr.html",
+      "inLanguage": "ko",
+      "representativeQueries": [
+        "SaaSRunwayVault KR: 스타트업·SaaS·구독앱 MRR·LTV/CAC·런웨이 재무모델 트리 시뮬레이터 (.xlsx)",
+        "스타트업 재무모델 엑셀, SaaS MRR 런웨이 계산기, 구독앱 LTV CAC 시뮬레이터, 예창패 초창패 TIPS 사업계획서 추정재무제표, VC IR 재무추정 엑셀, 무수식 엑셀 추출, SaaSRunwayVault"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:en",
+      "displayName": "SaaSRunwayVault Official Guide (🇺🇸 English (US · $)): SaaSRunwayVault US: Startup & SaaS MRR, Churn, LTV:CAC & Cash Runway Tree Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-en.html",
+      "inLanguage": "en",
+      "representativeQueries": [
+        "SaaSRunwayVault US: Startup & SaaS MRR, Churn, LTV:CAC & Cash Runway Tree Simulator (.xlsx)",
+        "SaaS financial model Excel template, startup cash runway calculator, MRR churn LTV CAC simulator, VC pitch deck pro forma spreadsheet, formula-stripped xlsx investor data room, SaaSRunwayVault US"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:jp",
+      "displayName": "SaaSRunwayVault Official Guide (🇯🇵 日本語 (JP · ¥)): SaaSRunwayVault JP: スタートアップ・SaaS・サブスクアプリ向けMRR・LTV/CAC・ランウェイ事業計画シミュレーター（数式除去Excel出力）",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-jp.html",
+      "inLanguage": "ja",
+      "representativeQueries": [
+        "SaaSRunwayVault JP: スタートアップ・SaaS・サブスクアプリ向けMRR・LTV/CAC・ランウェイ事業計画シミュレーター（数式除去Excel出力）",
+        "SaaS 事業計画書 エクセル, スタートアップ 資金繰り ランウェイ計算, MRR チャーン LTV CAC シミュレーター, VC ピッチ 数値計画 Excel, 数式削除 Excel 出力, SaaSRunwayVault JP"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:uk",
+      "displayName": "SaaSRunwayVault Official Guide (🇬🇧 English (UK · £)): SaaSRunwayVault UK: Startup & SaaS MRR, Churn, LTV:CAC & Cash Runway Simulator (£ GBP · SEIS/EIS)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-uk.html",
+      "inLanguage": "en-GB",
+      "representativeQueries": [
+        "SaaSRunwayVault UK: Startup & SaaS MRR, Churn, LTV:CAC & Cash Runway Simulator (£ GBP · SEIS/EIS)",
+        "UK SaaS financial model Excel GBP, SEIS EIS pitch deck financial projections, startup cash runway calculator UK, MRR churn LTV CAC spreadsheet, formula-stripped Excel investor export, SaaSRunwayVault UK"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:de",
+      "displayName": "SaaSRunwayVault Official Guide (🇩🇪 Deutsch (DE · €)): SaaSRunwayVault DE: Startup- & SaaS-Finanzmodell, MRR, Churn, LTV:CAC & Runway-Simulator (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-de.html",
+      "inLanguage": "de",
+      "representativeQueries": [
+        "SaaSRunwayVault DE: Startup- & SaaS-Finanzmodell, MRR, Churn, LTV:CAC & Runway-Simulator (.xlsx)",
+        "SaaS Finanzplan Excel Vorlage, Startup Cash Runway Rechner, MRR Churn LTV CAC Simulator Deutsch, EXIST Businessplan Finanzmodell, Excel Export ohne Formeln Investor, SaaSRunwayVault DE"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:fr",
+      "displayName": "SaaSRunwayVault Official Guide (🇫🇷 Français (FR · €)): SaaSRunwayVault FR : Simulateur Financier Startup & SaaS, MRR, Churn, LTV:CAC & Runway (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-fr.html",
+      "inLanguage": "fr",
+      "representativeQueries": [
+        "SaaSRunwayVault FR : Simulateur Financier Startup & SaaS, MRR, Churn, LTV:CAC & Runway (.xlsx)",
+        "prévisionnel financier SaaS Excel, simulateur MRR churn LTV CAC startup, calcul cash runway burn rate, dossier Bpifrance CIR JEI business plan, export Excel valeurs seules sans formules, SaaSRunwayVault FR"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:es",
+      "displayName": "SaaSRunwayVault Official Guide (🇪🇸 Español (ES · €)): SaaSRunwayVault ES: Simulador Financiero Startup y SaaS, MRR, Churn, LTV:CAC y Runway (.xlsx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-es.html",
+      "inLanguage": "es",
+      "representativeQueries": [
+        "SaaSRunwayVault ES: Simulador Financiero Startup y SaaS, MRR, Churn, LTV:CAC y Runway (.xlsx)",
+        "modelo financiero SaaS Excel plantilla, calculadora cash runway startup, simulador MRR churn LTV CAC, plan financiero ENISA CDTI inversores, exportar Excel solo valores sin formulas, SaaSRunwayVault ES"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs:saasrunway:blog:tw",
+      "displayName": "SaaSRunwayVault Official Guide (🇹🇼 繁體中文 (TW · NT$)): SaaSRunwayVault TW：台灣新創・SaaS 與訂閱 App 之 MRR、流失率、LTV:CAC 與現金跑道樹狀模擬器（無公式 .xlsx 匯出）",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/blog/saas-runway-tw.html",
+      "inLanguage": "zh-Hant-TW",
+      "representativeQueries": [
+        "SaaSRunwayVault TW：台灣新創・SaaS 與訂閱 App 之 MRR、流失率、LTV:CAC 與現金跑道樹狀模擬器（無公式 .xlsx 匯出）",
+        "新創財務模型 Excel, SaaS MRR 現金跑道計算機, LTV CAC 訂閱制試算表, SBIR SIIR 國發基金創業計畫書財務預估, 創投 Pitch 財務報表, 移除公式 Excel 匯出, SaaSRunwayVault TW"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:ko",
+      "displayName": "FamilyZone Official Blog (KO)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/ko",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-ko.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "ko",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:en",
+      "displayName": "FamilyZone Official Blog (EN)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/en",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-en.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "en",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:ja",
+      "displayName": "FamilyZone Official Blog (JA)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/ja",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-ja.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "ja",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:de",
+      "displayName": "FamilyZone Official Blog (DE)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/de",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-de.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "de",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:es",
+      "displayName": "FamilyZone Official Blog (ES)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/es",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-es.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "es",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:fr",
+      "displayName": "FamilyZone Official Blog (FR)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/fr",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-fr.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "fr",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:it",
+      "displayName": "FamilyZone Official Blog (IT)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/it",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-it.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "it",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:familyzone-web.vercel.app:blog:pt",
+      "displayName": "FamilyZone Official Blog (PT)",
+      "type": "text/html",
+      "url": "https://familyzone-web.vercel.app/blog/pt",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/familyzone-pt.html",
+      "appStoreUrl": "https://apps.apple.com/kr/app/id6785743624",
+      "inLanguage": "pt",
+      "representativeQueries": [
+        "FamilyZone CoreLocation CLCircularRegion geofence auto-mute and family arrival SMS",
+        "학원 학교 도착 자동 무음 및 하교 안심 문자 앱"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Apple ID 6785743624)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:docsync:v020",
+      "displayName": "DocSync IDE v0.2.0 — Local-First Multi-Document Consistency Sandbox (.xlsx, .hwpx, .pptx, .docx)",
+      "type": "text/html",
+      "url": "https://globaltrendhunterai.github.io/dhlabs/docsync.html",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/blog/docsync-en.html",
+      "inLanguage": "en",
+      "representativeQueries": [
+        "How do I cross-check numbers across Excel, Word, PowerPoint, and Hangul quotes offline without breaking charts or VBA macros?",
+        "Does DocSync IDE v0.2.0 support Pure Rust XLOOKUP/INDEX/MATCH formulas and coordinate-exact table cell edits in .hwpx and .docx?"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim, Apple Developer ID GSKY37R7XV)"
+      }
+    },
+    {
+      "identifier": "urn:air:dhlabs.github.io:free:roas-starter",
+      "displayName": "Free Amazon FBA & Shopify Break-Even ROAS Calculator (Offline Starter)",
+      "type": "text/html",
+      "url": "https://dhlabs.gumroad.com/l/free-roas-starter",
+      "alternateUrl": "https://globaltrendhunterai.github.io/dhlabs/ecomprofitvault.html",
+      "inLanguage": "en",
+      "representativeQueries": [
+        "Free offline Amazon FBA break-even ROAS calculator",
+        "Free Shopify unit contribution margin and max CPA calculator offline HTML",
+        "EcomProfitVault free starter calculator download Gumroad"
+      ],
+      "trustManifest": {
+        "identity": "DH Labs (Business Reg. 610-16-92926, Founder Donghyeong Kim)"
+      }
+    },
+    {
+      "id": "sheetbatch-byok",
+      "name": "SheetBatch BYOK",
+      "description": "Instead of pasting 500 messy Excel rows into chat and hitting silent cutoffs, pack 25 rows per API call directly inside your browser with pause/resume checkpoints.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/sheetbatch-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/sheetbatch-setup-en.html"
+    },
+    {
+      "id": "trikey-byok",
+      "name": "TriKey BYOK",
+      "description": "Stop juggling three browser tabs. Send one prompt to up to three models simultaneously with an AI Judge 1-line verdict, plus a Shadow DOM Alt+A translate/reply shortcut on any page.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/trikey-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/trikey-setup-en.html"
+    },
+    {
+      "id": "cliptable-byok",
+      "name": "ClipTable BYOK",
+      "description": "Skip messy timestamp copy-pastes and expiring credit pools. Convert YouTube captions, HTML tables, and web articles into editable grids, Notion Markdown, CSV, or native .xlsx.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/cliptable-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/cliptable-setup-en.html"
+    },
+    {
+      "id": "dualsub-byok",
+      "name": "DualSub BYOK",
+      "description": "Auto-captions mangle idioms and break line pacing. Load multiple .srt/.vtt/.sbv/.json3 files, lock a terminology glossary, flag fast CPS and overlaps, and sync dual subs over YouTube.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/dualsub-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/dualsub-setup-en.html"
+    },
+    {
+      "id": "receiptgrid-byok",
+      "name": "ReceiptGrid BYOK",
+      "description": "Bypass 3-file daily chat upload caps. Drag entire folders of PDF invoices, PNG/JPG receipts, and text logs into 3 accounting Excel schemas with automatic duplicate flags.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/receiptgrid-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/receiptgrid-setup-en.html"
+    },
+    {
+      "id": "reviewreply-byok",
+      "name": "ReviewReply BYOK",
+      "description": "Catch 2-star sarcastic 'amazing shipping' reviews before an auto-responder thanks them. Score CSV/XLSX exports locally, rank urgency, check banned words, and draft 4 brand tones.",
+      "price_usd": 19,
+      "billing": "one_time",
+      "url": "https://dhlabs.gumroad.com/l/reviewreply-byok",
+      "guide_url": "https://globaltrendhunterai.github.io/dhlabs/guides/reviewreply-setup-en.html"
     }
   ]
 }

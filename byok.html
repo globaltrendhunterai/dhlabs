@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>DH Labs BYOK Chrome Extensions — 6 Local-First AI Tools (Own Forever)</title>
+  <meta name="description" content="Six local-first Chrome MV3 AI extensions for Excel batches, 3-AI comparison, YouTube-to-table, dual subtitles, receipt folders, and review replies. One-time purchase, zero vendor cloud upload, works with your own API key or free local Ollama.">
+  <link rel="canonical" href="https://globaltrendhunterai.github.io/dhlabs/byok.html">
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="DH Labs BYOK Chrome Extensions — 6 Local-First AI Tools">
+  <meta property="og:description" content="One-time purchase ($19 each), zero vendor backend, works with Gemini free tier, OpenAI, Claude, OpenRouter, or offline local Ollama.">
+  <meta property="og:url" content="https://globaltrendhunterai.github.io/dhlabs/byok.html">
+  <meta property="og:type" content="website">
+  <script src="/dhlabs/dh-telemetry.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "DH Labs BYOK Chrome Extensions",
+    "description": "Six local-first Chrome MV3 AI productivity extensions with zero monthly SaaS subscription.",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "SheetBatch BYOK", "url": "https://dhlabs.gumroad.com/l/sheetbatch-byok"},
+      {"@type": "ListItem", "position": 2, "name": "TriKey BYOK", "url": "https://dhlabs.gumroad.com/l/trikey-byok"},
+      {"@type": "ListItem", "position": 3, "name": "ClipTable BYOK", "url": "https://dhlabs.gumroad.com/l/cliptable-byok"},
+      {"@type": "ListItem", "position": 4, "name": "DualSub BYOK", "url": "https://dhlabs.gumroad.com/l/dualsub-byok"},
+      {"@type": "ListItem", "position": 5, "name": "ReceiptGrid BYOK", "url": "https://dhlabs.gumroad.com/l/receiptgrid-byok"},
+      {"@type": "ListItem", "position": 6, "name": "ReviewReply BYOK", "url": "https://dhlabs.gumroad.com/l/reviewreply-byok"}
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #EAE6DF;
+      --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D;
+      --card: #F7F4EE;
+      --ink: #0F241D;
+      --muted: #4B5563;
+      --accent: #EA580C;
+      --mint: #34D399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+      line-height: 1.55;
+      min-height: 100dvh;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(234, 230, 223, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(15, 36, 29, 0.12);
+    }
+    .topbar__inner {
+      max-width: 960px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: var(--ink); text-decoration: none; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.2); }
+    .nav-link { font-size: 13px; font-weight: 700; color: var(--emerald); text-decoration: none; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(15, 36, 29, 0.2); background: #FFF; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 18px 60px; }
+    .hero {
+      background: linear-gradient(155deg, #132C24 0%, var(--emerald) 100%);
+      color: #F7F4EE; border-radius: 22px; padding: 30px 26px; margin-bottom: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 18px 34px rgba(15, 36, 29, 0.16);
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 800;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px; padding: 5px 11px; margin-bottom: 12px; color: var(--mint);
+    }
+    h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.2; letter-spacing: -0.025em; margin-bottom: 10px; }
+    .lead { font-size: 15px; color: rgba(247, 244, 238, 0.86); max-width: 68ch; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid rgba(15, 36, 29, 0.14);
+      border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 10px 24px rgba(15, 36, 29, 0.06);
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .slot { font-size: 11px; font-weight: 800; letter-spacing: 0.05em; color: var(--accent); text-transform: uppercase; }
+    .price { font-size: 13px; font-weight: 800; color: #F7F4EE; background: var(--emerald); padding: 4px 10px; border-radius: 999px; }
+    h2 { font-size: 19px; line-height: 1.25; }
+    .card p { font-size: 13.8px; color: var(--muted); }
+    .limits { font-size: 12.2px; color: #6B7280; background: rgba(15, 36, 29, 0.045); border-radius: 10px; padding: 9px 11px; }
+    .actions { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
+    .btn {
+      flex: 1; text-align: center; text-decoration: none; font-weight: 800; font-size: 13.5px;
+      padding: 10px 12px; border-radius: 10px;
+    }
+    .btn-primary { background: var(--accent); color: #FFF; }
+    .btn-ghost { background: #FFF; color: var(--emerald); border: 1px solid rgba(15, 36, 29, 0.22); }
+    .trust {
+      margin-top: 24px; background: var(--card); border: 1px solid rgba(15, 36, 29, 0.14);
+      border-radius: 18px; padding: 20px; font-size: 13.8px; color: var(--muted);
+    }
+    .trust h3 { font-size: 16px; color: var(--ink); margin-bottom: 8px; }
+    footer { margin-top: 26px; text-align: center; font-size: 12.5px; color: var(--muted); }
+    footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="./index.html"><span class="brand-dot"></span><span>DH Labs</span></a>
+      <a class="nav-link" href="./links/pcaitools-en.html">@pcaitools_studio Links</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">BYOK CHROME MV3 SUITE · 100% LOCAL</div>
+      <h1>6 Local-First AI Chrome Extensions. Pay Once, Own Forever.</h1>
+      <p class="lead">Direct Answer: Each DH Labs BYOK extension runs entirely inside your Chromium browser (Chrome, Edge, Brave) with zero vendor backend server. Bring your own API key (Gemini free tier, OpenAI, Claude, OpenRouter) or run 100% offline with local Ollama. Every tool is $19 USD one-time with honest scope notes below.</p>
+    </section>
+
+    <section class="grid" aria-label="BYOK Extensions">
+      <article class="card">
+        <div class="card-top"><span class="slot">#1 · Spreadsheets</span><span class="price">$19 Once</span></div>
+        <h2>SheetBatch BYOK</h2>
+        <p>Pack 25 rows per API call (-96% calls: 500 to 20) for messy local .xlsx and .csv files. Pause/resume checkpoints, 429 retry, JSON repair, native .xlsx &amp; UTF-8 CSV export.</p>
+        <div class="limits"><strong>Scope:</strong> Desktop Chrome/Edge/Brave, sheet1 basis. Native Excel stays ahead for complex live formulas and charts.</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://dhlabs.gumroad.com/l/sheetbatch-byok">Get on Gumroad</a>
+          <a class="btn btn-ghost" href="./guides/sheetbatch-setup-en.html">Setup Guide</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="slot">#2 · Compare &amp; Translate</span><span class="price">$19 Once</span></div>
+        <h2>TriKey BYOK</h2>
+        <p>3-column side-by-side AI Arena + AI Judge 1-line verdict + Shadow DOM Alt+A drag translate, reply, summary, and polish overlay on any web page.</p>
+        <div class="limits"><strong>Scope:</strong> Desktop Chromium only (no mobile app). Official subscriptions stay ahead for live voice, deep research, and cloud storage.</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://dhlabs.gumroad.com/l/trikey-byok">Get on Gumroad</a>
+          <a class="btn btn-ghost" href="./guides/trikey-setup-en.html">Setup Guide</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="slot">#3 · Video &amp; Web Tables</span><span class="price">$19 Once</span></div>
+        <h2>ClipTable BYOK</h2>
+        <p>Turn YouTube captions and web pages into clean editable tables, Notion Markdown, UTF-8 CSV, and native .xlsx. Zero-token HTML/Markdown table parsing built in.</p>
+        <div class="limits"><strong>Scope:</strong> No STT for uncaptioned video/audio. Exports files instead of automatic Notion database sync.</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://dhlabs.gumroad.com/l/cliptable-byok">Get on Gumroad</a>
+          <a class="btn btn-ghost" href="./guides/cliptable-setup-en.html">Setup Guide</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="slot">#4 · Subtitles &amp; QA</span><span class="price">$19 Once</span></div>
+        <h2>DualSub BYOK</h2>
+        <p>Batch translate .srt, .vtt, .sbv, and JSON3 files with locked glossary enforcement, CPS/line-length/overlap QA diagnostics, sync shift, and YouTube dual-sub overlay.</p>
+        <div class="limits"><strong>Scope:</strong> Desktop Chrome/Edge + YouTube focus (no Netflix/Disney+ multi-OTT or AI speaking coaching).</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://dhlabs.gumroad.com/l/dualsub-byok">Get on Gumroad</a>
+          <a class="btn btn-ghost" href="./guides/dualsub-setup-en.html">Setup Guide</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="slot">#5 · Receipts &amp; PDFs</span><span class="price">$19 Once</span></div>
+        <h2>ReceiptGrid BYOK</h2>
+        <p>Drag entire folders of receipts and PDF invoices (11 file formats) into 3 Excel accounting schemas with duplicate alerts, FX notes, and .xlsx/CSV/TSV/Markdown export.</p>
+        <div class="limits"><strong>Scope:</strong> No mobile camera app or live bank/ERP sync. Scanned image-only PDFs need a vision AI model.</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://dhlabs.gumroad.com/l/receiptgrid-byok">Get on Gumroad</a>
+          <a class="btn btn-ghost" href="./guides/receiptgrid-setup-en.html">Setup Guide</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="slot">#6 · Reviews &amp; CS</span><span class="price">$19 Once</span></div>
+        <h2>ReviewReply BYOK</h2>
+        <p>Analyze review CSV/XLSX exports locally for sentiment, sarcasm alerts, urgency ranking, listing improvement insights, banned-word checks, and 4 brand-tone CS reply drafts.</p>
+        <div class="limits"><strong>Scope:</strong> No auto-post macros (1-click copy, seller reviews and posts manually). Desktop Chromium only.</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://dhlabs.gumroad.com/l/reviewreply-byok">Get on Gumroad</a>
+          <a class="btn btn-ghost" href="./guides/reviewreply-setup-en.html">Setup Guide</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="trust">
+      <h3>Install Once in 60 Seconds (Windows / macOS / Linux)</h3>
+      <p>1) Unzip the Gumroad archive to a permanent folder. 2) Open <code>chrome://extensions</code> (or <code>edge://extensions</code>) and enable <strong>Developer mode</strong>. 3) Click <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code>. All 6 tools include an instant Demo Mode so you can test before entering an API key.</p>
+    </section>
+
+    <footer>
+      <span>DH Labs · Verified Official Storefront</span> · <a href="https://dhlabs.gumroad.com">Gumroad</a> · <a href="./index.html">All Tools</a>
+    </footer>
+  </main>
+</body>
+</html>
