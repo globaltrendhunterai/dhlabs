@@ -28,6 +28,7 @@
 <meta content="1제품=1사이트 단일 완제품 영구 소장(3.9만~7.9만 원) &amp; 상주형 무인 엔진 기간권(2.9만~6.9만 원) 즉시 발급." name="twitter:description"/>
 <meta content="https://globaltrendhunterai.github.io/dhlabs/og_preview.png" name="twitter:image"/>
 <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+<script src="/dhlabs/dh-telemetry.js" defer></script>
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
 <!-- Structured Data (JSON-LD): Organization + Person + SoftwareApplication + VideoObject + BreadcrumbList + FAQPage -->
 <!-- Structured Data (JSON-LD): Organization + Person + SoftwareApplication + BreadcrumbList + FAQPage -->
@@ -2148,7 +2149,11 @@ html.dark .text-\[\#14532D\]:not([class*="dark:text-"]) {
           ? ('[Naver SmartStore KRW Official Checkout]\n\nItem: ' + activeTitle + '\nAmount: ₩' + priceAmount.toLocaleString() + ' (VAT Included)\nStore URL: ' + ssUrl + '\n\n(For B2B tax invoice orders, use the invoice button below.) Click OK to open Naver SmartStore.')
           : ('[네이버 스마트스토어 공식 원화(KRW) 결제]\n\n• 선택 품목: ' + activeTitle + '\n• 정찰 금액: ₩' + priceAmount.toLocaleString() + ' (VAT 포함)\n• 공식 상품 URL: ' + ssUrl + '\n\n※ 법인·개인사업자 세금계산서 발주는 하단 [세금계산서·무통장 즉시 발주] 버튼을 이용하세요.\n\n확인을 누르시면 스마트스토어 공식 결제 페이지가 열립니다.');
         if (confirm(ssConfirmMsg)) {
-          window.open(ssUrl, '_blank', 'noopener');
+          if (window.DHSmartHandoff && typeof window.DHSmartHandoff.openSmartStore === 'function') {
+            window.DHSmartHandoff.openSmartStore(ssUrl, { newTab: true, detail: activeSku || currentTrack });
+          } else {
+            window.open(ssUrl, '_blank', 'noopener');
+          }
         }
         return;
       }

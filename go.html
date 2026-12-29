@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>디에이치랩스 공식 스마트스토어 이동</title>
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script src="/dhlabs/dh-telemetry.js"></script>
+  <style>
+    :root {
+      --paper: #EAE6DF;
+      --paper-line: rgba(15, 36, 29, 0.065);
+      --emerald: #0F241D;
+      --emerald-deep: #0B1B16;
+      --card: #F7F4EE;
+      --ink: #0F241D;
+      --muted: #4B5563;
+      --accent: #EA580C;
+      --accent-dark: #C2410C;
+      --mint: #A7F3D0;
+      --mint-dot: #34D399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--paper-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px calc(24px + env(safe-area-inset-bottom, 0px));
+      overflow-x: hidden;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .shell {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid rgba(15, 36, 29, 0.14);
+      box-shadow: 0 24px 52px rgba(15, 36, 29, 0.2), 0 4px 12px rgba(15, 36, 29, 0.08);
+    }
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 88% 14%, rgba(234, 88, 12, 0.26) 0%, rgba(234, 88, 12, 0) 50%),
+        linear-gradient(155deg, #16342B 0%, var(--emerald) 62%, var(--emerald-deep) 100%);
+      color: #F7F4EE;
+      padding: 24px 20px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #F7F4EE;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 12px;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mint-dot);
+      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.22);
+    }
+    .brand {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--mint);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      line-height: 1.32;
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+    }
+    .desc {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: rgba(247, 244, 238, 0.85);
+    }
+    .body {
+      padding: 18px 18px 20px;
+      display: grid;
+      gap: 10px;
+    }
+    .meta {
+      background: rgba(15, 36, 29, 0.055);
+      border: 1px solid rgba(15, 36, 29, 0.1);
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: #2B4239;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .meta strong {
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .meta-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--accent-dark);
+      font-weight: 700;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 65%;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      border-radius: 14px;
+      padding: 13.5px 14px;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none;
+      border: 1px solid rgba(15, 36, 29, 0.15);
+      background: #FFFFFF;
+      color: var(--ink);
+      cursor: pointer;
+      font-family: inherit;
+      line-height: 1.2;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+    .btn--primary {
+      background: linear-gradient(135deg, #F97316 0%, var(--accent) 100%);
+      color: #FFFFFF;
+      border-color: rgba(194, 65, 12, 0.52);
+      box-shadow: 0 12px 24px rgba(234, 88, 12, 0.28);
+    }
+    .btn--secondary {
+      background: #EFEAE0;
+      border-color: rgba(15, 36, 29, 0.14);
+    }
+    .btn--ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .btn[hidden] { display: none; }
+    .hint {
+      display: none;
+      background: #FFF7ED;
+      border: 1px solid rgba(234, 88, 12, 0.38);
+      color: #9A3412;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.48;
+    }
+    .hint.is-open { display: block; }
+    .tip {
+      text-align: center;
+      font-size: 11.8px;
+      color: var(--muted);
+      line-height: 1.45;
+      margin-top: 2px;
+    }
+    .foot {
+      text-align: center;
+      padding: 0 18px 16px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .foot a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn { transition: none; }
+      .btn:active { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell" role="main">
+    <header class="hero">
+      <div class="badge"><span class="dot"></span><span id="go-badge">DH LABS · SMARTSTORE</span></div>
+      <div class="brand">디에이치랩스 공식 스마트스토어</div>
+      <h1 id="go-title">네이버 앱으로 열면 로그인 없이 바로 결제돼요</h1>
+      <p class="desc" id="go-desc">인앱 브라우저에서는 네이버 로그인이 풀려 구매 단계에서 막힐 수 있습니다.</p>
+    </header>
+
+    <section class="body">
+      <div class="meta">
+        <strong>공식 스토어 연결</strong>
+        <span class="meta-code" id="go-dest-label">dhlabs-official</span>
+      </div>
+
+      <a class="btn btn--primary" id="btn-naver-app" href="https://smartstore.naver.com/dhlabs-official" data-dh-bypass-handoff="1">네이버 앱으로 바로 열기</a>
+      <a class="btn btn--secondary" id="btn-chrome" href="https://smartstore.naver.com/dhlabs-official" data-dh-bypass-handoff="1" hidden>Chrome 브라우저로 열기</a>
+      <button class="btn" id="btn-copy" type="button">스토어 주소 복사하기</button>
+      <div class="hint" id="go-hint">앱이 바로 열리지 않으면 우측 상단 [⋯] → '외부 브라우저(Safari)에서 열기' 또는 위 주소 복사를 이용하세요.</div>
+      <a class="btn btn--ghost" id="btn-continue" href="https://smartstore.naver.com/dhlabs-official" data-dh-bypass-handoff="1">그냥 현재 화면으로 계속 보기</a>
+      <p class="tip" id="go-tip">iPhone 팁: 오른쪽 위 [⋯] → '외부 브라우저에서 열기'</p>
+    </section>
+
+    <footer class="foot">
+      <a href="./links/dhlabs-kr.html">공식 링크 허브로 돌아가기</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var STORE_BASE = 'https://smartstore.naver.com/dhlabs-official';
+
+      function localSanitizeNt(raw) {
+        if (!raw) return '';
+        return String(raw)
+          .toLowerCase()
+          .trim()
+          .replace(/[^a-z0-9_-]+/g, '_')
+          .replace(/^_+|_+$/g, '')
+          .slice(0, 48);
+      }
+
+      function localDetectEnv(rawUa) {
+        var ua = String(rawUa !== undefined ? rawUa : ((window.navigator && window.navigator.userAgent) || ''));
+        var isNaverApp = /NAVER\(inapp|NAVER\//i.test(ua);
+        var isAndroid = /Android/i.test(ua);
+        var isIOS = /iPhone|iPad|iPod/i.test(ua);
+        var inAppName = '';
+        if (/Instagram/i.test(ua)) inAppName = 'instagram';
+        else if (/Barcelona|Threads/i.test(ua)) inAppName = 'threads';
+        else if (/KAKAOTALK/i.test(ua)) inAppName = 'kakaotalk';
+        else if (/FBAN|FBAV|FB_IAB/i.test(ua)) inAppName = 'facebook';
+        else if (/Line\//i.test(ua)) inAppName = 'line';
+        else if (/Twitter/i.test(ua)) inAppName = 'x';
+        else if (/TikTok|BytedanceWebview|musical_ly/i.test(ua)) inAppName = 'tiktok';
+        else if (/Pinterest/i.test(ua)) inAppName = 'pinterest';
+        else if (/Snapchat/i.test(ua)) inAppName = 'snapchat';
+        return {
+          isNaverApp: isNaverApp,
+          isAndroid: isAndroid,
+          isIOS: isIOS,
+          inAppName: isNaverApp ? '' : inAppName,
+          inApp: Boolean(!isNaverApp && inAppName),
+          shouldIntercept: Boolean(!isNaverApp && (isAndroid || isIOS) && inAppName)
+        };
+      }
+
+      function resolveWhitelistTarget(searchStr) {
+        var params = new URLSearchParams(searchStr || '');
+        var rawP = (params.get('p') || '').trim();
+        var isValidProduct = /^\d{5,15}$/.test(rawP);
+        var baseTarget = isValidProduct ? (STORE_BASE + '/products/' + rawP) : STORE_BASE;
+        var label = isValidProduct ? ('products/' + rawP) : 'dhlabs-official';
+
+        var sanitize = (window.DHSmartHandoff && window.DHSmartHandoff.sanitizeNt) || localSanitizeNt;
+        var src = sanitize(params.get('src') || params.get('utm_source')) || 'instagram';
+        var med = sanitize(params.get('med') || params.get('utm_medium')) || 'dm';
+        var det = sanitize(params.get('det') || params.get('utm_campaign')) || 'direct';
+
+        var parsed = new URL(baseTarget);
+        parsed.searchParams.set('nt_source', src);
+        parsed.searchParams.set('nt_medium', med);
+        parsed.searchParams.set('nt_detail', det);
+        return {
+          url: parsed.toString(),
+          label: label,
+          productId: isValidProduct ? rawP : '',
+          nt_source: src,
+          nt_medium: med,
+          nt_detail: det
+        };
+      }
+
+      function localBuildNaverAppUrls(finalUrl) {
+        var encoded = encodeURIComponent(finalUrl);
+        var stripped = finalUrl.replace(/^https?:\/\//i, '');
+        return {
+          finalUrl: finalUrl,
+          naverScheme: 'naversearchapp://inappbrowser?url=' + encoded + '&target=new&version=6',
+          androidNaverIntent:
+            'intent://inappbrowser?url=' +
+            encoded +
+            '&target=new&version=6#Intent;scheme=naversearchapp;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.nhn.android.search;S.browser_fallback_url=' +
+            encoded +
+            ';end',
+          androidChromeIntent:
+            'intent://' +
+            stripped +
+            '#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.android.chrome;S.browser_fallback_url=' +
+            encoded +
+            ';end'
+        };
+      }
+
+      function track(name, data) {
+        if (typeof window.gtag === 'function') {
+          var p = data || {};
+          p.transport_type = 'beacon';
+          window.gtag('event', name, p);
+        }
+      }
+
+      function copyStr(text, cb) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { cb(true); }, function () { fallback(text, cb); });
+          return;
+        }
+        fallback(text, cb);
+      }
+
+      function fallback(text, cb) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', 'readonly');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          if (ta.setSelectionRange) ta.setSelectionRange(0, text.length);
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          cb(Boolean(ok));
+        } catch (e) {
+          cb(false);
+        }
+      }
+
+      var target = resolveWhitelistTarget(window.location.search);
+      var env = (window.DHSmartHandoff && window.DHSmartHandoff.detectEnv)
+        ? window.DHSmartHandoff.detectEnv()
+        : localDetectEnv();
+      var urls = (window.DHSmartHandoff && window.DHSmartHandoff.buildNaverAppUrls)
+        ? window.DHSmartHandoff.buildNaverAppUrls(target.url)
+        : localBuildNaverAppUrls(target.url);
+
+      window.__DH_GO_DEBUG__ = { target: target, env: env, urls: urls };
+
+      var badgeEl = document.getElementById('go-badge');
+      var titleEl = document.getElementById('go-title');
+      var descEl = document.getElementById('go-desc');
+      var destLabelEl = document.getElementById('go-dest-label');
+      var naverBtn = document.getElementById('btn-naver-app');
+      var chromeBtn = document.getElementById('btn-chrome');
+      var copyBtn = document.getElementById('btn-copy');
+      var hintEl = document.getElementById('go-hint');
+      var contBtn = document.getElementById('btn-continue');
+      var tipEl = document.getElementById('go-tip');
+
+      destLabelEl.textContent = target.label;
+      contBtn.href = target.url;
+
+      var baseMeta = {
+        source_page: 'go',
+        inapp_env: env.inAppName || 'direct',
+        os_family: env.isAndroid ? 'android' : (env.isIOS ? 'ios' : 'other'),
+        nt_source: target.nt_source,
+        nt_medium: target.nt_medium,
+        nt_detail: target.nt_detail
+      };
+
+      if (!env.shouldIntercept) {
+        badgeEl.textContent = 'REDIRECTING · OFFICIAL STORE';
+        titleEl.textContent = '디에이치랩스 공식 스마트스토어로 이동 중...';
+        descEl.textContent = '잠시 후 자동으로 열립니다. 이동하지 않으면 아래 버튼을 눌러주세요.';
+        naverBtn.href = target.url;
+        naverBtn.textContent = '스마트스토어로 바로 이동';
+        contBtn.hidden = true;
+        tipEl.textContent = '안전한 공식 smartstore.naver.com/dhlabs-official 페이지로 연결됩니다.';
+        copyBtn.addEventListener('click', function () {
+          copyStr(target.url, function (ok) {
+            copyBtn.textContent = ok ? '주소 복사 완료 ✓' : '복사 실패 — 직접 길게 눌러 복사';
+          });
+        });
+        track('go_direct_redirect', baseMeta);
+        window.location.replace(target.url);
+        return;
+      }
+
+      badgeEl.textContent = 'FAST CHECKOUT · ' + (env.inAppName || 'IN-APP').toUpperCase();
+      naverBtn.href = env.isAndroid ? urls.androidNaverIntent : urls.naverScheme;
+
+      if (env.isAndroid) {
+        chromeBtn.hidden = false;
+        chromeBtn.href = urls.androidChromeIntent;
+        tipEl.textContent = "Android 팁: 오른쪽 위 [⋮] → '브라우저에서 열기'";
+        chromeBtn.addEventListener('click', function () {
+          track('inapp_chrome_tap', baseMeta);
+        });
+      } else {
+        tipEl.textContent = "iPhone 팁: 오른쪽 위 [⋯] → '외부 브라우저에서 열기'";
+      }
+
+      var iosTimer = null;
+      function clearIosTimer() {
+        if (iosTimer) {
+          clearTimeout(iosTimer);
+          iosTimer = null;
+        }
+      }
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') clearIosTimer();
+      });
+      window.addEventListener('pagehide', clearIosTimer);
+
+      naverBtn.addEventListener('click', function () {
+        track('inapp_naver_app_tap', baseMeta);
+        if (env.isIOS) {
+          clearIosTimer();
+          iosTimer = setTimeout(function () {
+            if (document.visibilityState === 'visible') {
+              hintEl.classList.add('is-open');
+            }
+          }, 1200);
+        }
+      });
+
+      copyBtn.addEventListener('click', function () {
+        copyStr(target.url, function (ok) {
+          copyBtn.textContent = ok ? '주소 복사 완료 ✓' : '복사 실패 — 직접 길게 눌러 복사';
+          track('inapp_copy_url', {
+            source_page: 'go',
+            inapp_env: baseMeta.inapp_env,
+            os_family: baseMeta.os_family,
+            nt_source: target.nt_source,
+            nt_medium: target.nt_medium,
+            nt_detail: target.nt_detail,
+            copy_ok: ok ? 1 : 0
+          });
+        });
+      });
+
+      contBtn.addEventListener('click', function () {
+        track('inapp_web_continue', baseMeta);
+      });
+
+      track('inapp_handoff_shown', baseMeta);
+
+      // Android in-app: single Intent attempt; card stays visible as manual fallback.
+      if (env.isAndroid) {
+        try {
+          window.location.href = urls.androidNaverIntent;
+        } catch (e) {
+          /* manual button remains available */
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
